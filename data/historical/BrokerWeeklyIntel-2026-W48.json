@@ -1,0 +1,2422 @@
+{
+ "week": "2026-W48",
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-29",
+ "report_version": "2.1",
+ "overall_sentiment": "mixed",
+ "brokers": [
+  {
+   "broker": "Groww",
+   "slug": "groww",
+   "overall_rating": 8.3,
+   "trend": "Stable",
+   "previous_rating": 8.5,
+   "rating_breakdown": {
+    "technical_reliability": 9.8,
+    "sentiment": 8.6,
+    "new_feature_response": 6.0,
+    "engagement": 9.8,
+    "support": 9.8,
+    "transparency": 7.1,
+    "historical_trend": 4.6,
+    "support_reviews": 9.8,
+    "transparency_base": 7.3,
+    "engagement_base": 9.8
+   },
+   "new_features": [],
+   "key_quotes": [
+    {
+     "quote": "STOP spamming the app with unnecessary bloatware stuff that nobody needs... keep it simple . unnecessary flashing useless features are ruining the user experience. or else give users an option to modify their terminal themselves",
+     "context": "Google Play review, 1★, 2026-11-29",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&hl=en_IN",
+     "platform": "other",
+     "broker": "Groww",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "Grow wale customer ke fraud kar rahe h kya iski shikayat aaj kal jaydada aa rahi h q",
+     "context": "Google Play review, 2★, 2026-11-29",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&hl=en_IN",
+     "platform": "other",
+     "broker": "Groww",
+     "sentimentScore": -0.5
+    },
+    {
+     "quote": "Super",
+     "context": "Google Play review, 5★, 2026-11-29",
+     "sentiment": "positive",
+     "source_url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&hl=en_IN",
+     "platform": "other",
+     "broker": "Groww",
+     "sentimentScore": 1.0
+    }
+   ],
+   "negative_themes": [
+    {
+     "theme": "Features/Gaps",
+     "count": 2,
+     "severity": "low",
+     "example_quotes": [
+      "STOP spamming the app with unnecessary bloatware stuff that nobody needs... keep it simple . unnecessary flashing useless features are ruining the user experien",
+      "I was able to log in to my cousin brother’s account earlier. However, the family account no longer provides an option to select “Brother” as the relationship."
+     ]
+    },
+    {
+     "theme": "Transparency",
+     "count": 2,
+     "severity": "low",
+     "example_quotes": [
+      "fraud app. recently in bangalore case, a woman lost 11 lakh in mutual fund recovering money. guys report this app. uninstall it..be aware",
+      "Grow wale customer ke fraud kar rahe h kya iski shikayat aaj kal jaydada aa rahi h q"
+     ]
+    },
+    {
+     "theme": "Charges",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "too much broker charges"
+     ]
+    },
+    {
+     "theme": "Other",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "very bad broker all is deley. & froud broker"
+     ]
+    }
+   ],
+   "technical_issues": [],
+   "watch_items": [],
+   "confidence": "High",
+   "sample": {
+    "play_reviews": 60,
+    "in_week": 60,
+    "from_date": "2026-11-29",
+    "to_date": "2026-11-29"
+   },
+   "official_complaints": {
+    "score": 9.8,
+    "rate_per_lakh": 1.64,
+    "rate_score": 10.0,
+    "resolution_rate": 94.2,
+    "months_used": [
+     "2026-04",
+     "2026-05",
+     "2026-06"
+    ],
+    "target_month": "2026-10",
+    "stale": true,
+    "avg_monthly_received": 220.3,
+    "active_clients": 13448194,
+    "latest": {
+     "month": "2026-06",
+     "received": 191,
+     "resolved": 234,
+     "pending_end": 42
+    }
+   },
+   "nse_complaints": {
+    "score": 10.0,
+    "rate_per_lakh": 0.88,
+    "avg_monthly": 121.7,
+    "active_clients": 13752402,
+    "months_used": [
+     "2026-10",
+     "2026-09",
+     "2026-08"
+    ],
+    "top_types": [
+     [
+      "V",
+      162
+     ],
+     [
+      "IX",
+      94
+     ],
+     [
+      "IV",
+      56
+     ]
+    ]
+   },
+   "official_combined_score": 9.9,
+   "regulatory_actions": {
+    "penalty": 0.23,
+    "orders": 18,
+    "penalty_lakh": 6.47,
+    "orders_per_10_lakh": 1.31,
+    "years": [
+     "2025-26",
+     "2026-27"
+    ]
+   },
+   "ucc_factor": {
+    "score": 9.06,
+    "data_month": "2026-10",
+    "active_clients": 13752402,
+    "total_ucc": 44850590,
+    "active_ratio_pct": 30.7,
+    "peer_median_ratio_pct": 18.2,
+    "growth_pct": 14.2,
+    "growth_basis": "12m",
+    "peer_median_growth_pct": -1.5,
+    "ratio_c": 1.0,
+    "growth_c": 0.62,
+    "adjustment": 0.0
+   }
+  },
+  {
+   "broker": "Dhan",
+   "slug": "dhan",
+   "overall_rating": 8.2,
+   "trend": "Stable",
+   "previous_rating": 8.3,
+   "rating_breakdown": {
+    "technical_reliability": 9.0,
+    "sentiment": 9.2,
+    "new_feature_response": 7.0,
+    "engagement": 9.8,
+    "support": 9.4,
+    "transparency": 6.3,
+    "historical_trend": 4.9,
+    "support_reviews": 9.3,
+    "transparency_base": 6.9,
+    "engagement_base": 9.8
+   },
+   "new_features": [],
+   "key_quotes": [
+    {
+     "quote": "Power Scalper and chart trading feel completely broken and unreliable! I place an order and the position doesn't even show up on the chart—even refreshing from the address bar leaves it missing. In live trading where every second and every rupee matters, a bug like this messes directly with a trader's money and trust.time and money waste app.Fix your basic chart and position sync before expecting anyone to trust this half-baked terminal!\"",
+     "context": "Google Play review, 1★, 2026-11-29",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.dhan.live&hl=en_IN",
+     "platform": "other",
+     "broker": "Dhan",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "In Dext T3 Layout, there is no VERTICAL 6 COLUMN Layout , Plz provide. Also while changing time frame in one column of a layout it is changing timeframe in all columns, if all columns can only show same timeframe then what is the use of multiple columns. You are doing great, Kindly correct the above problems also. Regards.",
+     "context": "Google Play review, 1★, 2026-11-29",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.dhan.live&hl=en_IN",
+     "platform": "other",
+     "broker": "Dhan",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "I am really happy with Dhan app. The app is very user-friendly and fast. Placing orders is very easy and the charts are very clear. Customer support is also good. Perfect app for traders. 5 stars!",
+     "context": "Google Play review, 5★, 2026-11-29",
+     "sentiment": "positive",
+     "source_url": "https://play.google.com/store/apps/details?id=com.dhan.live&hl=en_IN",
+     "platform": "other",
+     "broker": "Dhan",
+     "sentimentScore": 1.0
+    }
+   ],
+   "negative_themes": [
+    {
+     "theme": "Support",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "Dhan supports different workflows, from manual investing to API-based trading.."
+     ]
+    },
+    {
+     "theme": "Other",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "it just totally sucks I'm trying to do face scan for opening account and it just doesn't work"
+     ]
+    },
+    {
+     "theme": "Reliability",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "Power Scalper and chart trading feel completely broken and unreliable! I place an order and the position doesn't even show up on the chart—even refreshing from "
+     ]
+    },
+    {
+     "theme": "Charges",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "Power Scalper and chart trading feel completely broken and unreliable! I place an order and the position doesn't even show up on the chart—even refreshing from "
+     ]
+    },
+    {
+     "theme": "UX",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "Power Scalper and chart trading feel completely broken and unreliable! I place an order and the position doesn't even show up on the chart—even refreshing from "
+     ]
+    },
+    {
+     "theme": "Features/Gaps",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "Power Scalper and chart trading feel completely broken and unreliable! I place an order and the position doesn't even show up on the chart—even refreshing from "
+     ]
+    },
+    {
+     "theme": "Performance",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "In Dext T3 Layout, there is no VERTICAL 6 COLUMN Layout , Plz provide. Also while changing time frame in one column of a layout it is changing timeframe in all "
+     ]
+    }
+   ],
+   "technical_issues": [
+    {
+     "broker": "Dhan",
+     "description": "Reliability: 1 of last 60 Play reviews report it",
+     "severity": "low",
+     "issue_type": "platform_wide",
+     "volume": 1,
+     "first_seen": "2026-11-29",
+     "last_seen": "2026-11-29"
+    },
+    {
+     "broker": "Dhan",
+     "description": "Performance: 1 of last 60 Play reviews report it",
+     "severity": "low",
+     "issue_type": "feature_specific",
+     "volume": 1,
+     "first_seen": "2026-11-29",
+     "last_seen": "2026-11-29"
+    }
+   ],
+   "watch_items": [],
+   "confidence": "High",
+   "sample": {
+    "play_reviews": 60,
+    "in_week": 60,
+    "from_date": "2026-11-28",
+    "to_date": "2026-11-29"
+   },
+   "official_complaints": {
+    "score": 9.3,
+    "rate_per_lakh": 3.9,
+    "rate_score": 9.2,
+    "resolution_rate": 94.8,
+    "months_used": [
+     "2026-08",
+     "2026-09",
+     "2026-10"
+    ],
+    "target_month": "2026-10",
+    "stale": false,
+    "avg_monthly_received": 43.7,
+    "active_clients": 1120901,
+    "latest": {
+     "month": "2026-10",
+     "received": 27,
+     "resolved": 35,
+     "pending_end": 7
+    }
+   },
+   "nse_complaints": {
+    "score": 9.6,
+    "rate_per_lakh": 1.4,
+    "avg_monthly": 16.0,
+    "active_clients": 1146640,
+    "months_used": [
+     "2026-10",
+     "2026-09",
+     "2026-08"
+    ],
+    "top_types": [
+     [
+      "V",
+      28
+     ],
+     [
+      "IV",
+      12
+     ],
+     [
+      "IX",
+      4
+     ]
+    ]
+   },
+   "official_combined_score": 9.45,
+   "regulatory_actions": {
+    "penalty": 0.59,
+    "orders": 10,
+    "penalty_lakh": 2.75,
+    "orders_per_10_lakh": 8.72,
+    "years": [
+     "2025-26",
+     "2026-27"
+    ]
+   },
+   "ucc_factor": {
+    "score": 10.0,
+    "data_month": "2026-10",
+    "active_clients": 1146640,
+    "total_ucc": 3533560,
+    "active_ratio_pct": 32.5,
+    "peer_median_ratio_pct": 18.2,
+    "growth_pct": 27.6,
+    "growth_basis": "MoM x12",
+    "peer_median_growth_pct": -1.5,
+    "ratio_c": 1.0,
+    "growth_c": 1.0,
+    "adjustment": 0.0
+   }
+  },
+  {
+   "broker": "Zerodha",
+   "slug": "zerodha",
+   "overall_rating": 8.2,
+   "trend": "Improving",
+   "previous_rating": 7.7,
+   "rating_breakdown": {
+    "technical_reliability": 8.5,
+    "sentiment": 8.0,
+    "new_feature_response": 8.0,
+    "engagement": 9.8,
+    "support": 9.6,
+    "transparency": 6.5,
+    "historical_trend": 5.9,
+    "support_reviews": 9.3,
+    "transparency_base": 7.0,
+    "engagement_base": 9.8
+   },
+   "new_features": [],
+   "key_quotes": [
+    {
+     "quote": "Discontinuing Streak just months after its 'high-quality' relaunch leaves active traders without a reliable way to run systematic intraday alerts and scans. We spent time rebuilding our setups on the new app, and shutting it down again disrupts our daily execution and forces us to look outside the Zerodha ecosystem. Trust in zerodha is fading.",
+     "context": "Google Play review, 1★, 2026-11-23",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.zerodha.kite3&hl=en_IN",
+     "platform": "other",
+     "broker": "Zerodha",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "view chart kai baar khulte hi nahi, bahut time le leta hai.",
+     "context": "Google Play review, 2★, 2026-11-29",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.zerodha.kite3&hl=en_IN",
+     "platform": "other",
+     "broker": "Zerodha",
+     "sentimentScore": -0.5
+    },
+    {
+     "quote": "Best app for traders in India. Thanks for adding scroll options for instruments for IQ chart. if possible consider this. Pls add option to hide indicator title and plus minus (for magnify) with IQ chart to have clean look on mobile.",
+     "context": "Google Play review, 5★, 2026-11-29",
+     "sentiment": "positive",
+     "source_url": "https://play.google.com/store/apps/details?id=com.zerodha.kite3&hl=en_IN",
+     "platform": "other",
+     "broker": "Zerodha",
+     "sentimentScore": 1.0
+    }
+   ],
+   "negative_themes": [
+    {
+     "theme": "Features/Gaps",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "Zerodha, \"I am aware of that, but I am specifically asking about Intraday (MIS) orders. Other brokers allow users to set both Stop-Loss and Target simultaneousl",
+      "your new feature was totally boring,,,every function was so long and full screen view like app code,,,,buy and sell screen and many options,,,,,previous version"
+     ]
+    },
+    {
+     "theme": "Performance",
+     "count": 2,
+     "severity": "low",
+     "example_quotes": [
+      "your new feature was totally boring,,,every function was so long and full screen view like app code,,,,buy and sell screen and many options,,,,,previous version",
+      "I sold my shares but funds balance is not changed."
+     ]
+    },
+    {
+     "theme": "Other",
+     "count": 2,
+     "severity": "low",
+     "example_quotes": [
+      "full screen required for web portal",
+      "verry poor aplication.tooo difficult use this aap.do not use this"
+     ]
+    },
+    {
+     "theme": "UX",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "view chart kai baar khulte hi nahi, bahut time le leta hai."
+     ]
+    },
+    {
+     "theme": "Transparency",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "bad app and never use these they are making bad business unlegit if u love ur money never put to this useless stock market all are bad cheating"
+     ]
+    },
+    {
+     "theme": "Support",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "Needs a feature which shows the realized profit (which should include dividends received) till now for each stock in the portfolio like other brokers do. Update"
+     ]
+    },
+    {
+     "theme": "Reliability",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "Discontinuing Streak just months after its 'high-quality' relaunch leaves active traders without a reliable way to run systematic intraday alerts and scans. We "
+     ]
+    }
+   ],
+   "technical_issues": [
+    {
+     "broker": "Zerodha",
+     "description": "Reliability: 1 of last 60 Play reviews report it",
+     "severity": "low",
+     "issue_type": "platform_wide",
+     "volume": 1,
+     "first_seen": "2026-11-23",
+     "last_seen": "2026-11-23"
+    },
+    {
+     "broker": "Zerodha",
+     "description": "Performance: 2 of last 60 Play reviews report it",
+     "severity": "low",
+     "issue_type": "feature_specific",
+     "volume": 2,
+     "first_seen": "2026-11-25",
+     "last_seen": "2026-11-26"
+    }
+   ],
+   "watch_items": [],
+   "confidence": "High",
+   "sample": {
+    "play_reviews": 60,
+    "in_week": 60,
+    "from_date": "2026-11-23",
+    "to_date": "2026-11-29"
+   },
+   "official_complaints": {
+    "score": 9.8,
+    "rate_per_lakh": 1.61,
+    "rate_score": 10.0,
+    "resolution_rate": 92.7,
+    "months_used": [
+     "2026-08",
+     "2026-09",
+     "2026-10"
+    ],
+    "target_month": "2026-10",
+    "stale": false,
+    "avg_monthly_received": 109.3,
+    "active_clients": 6791541,
+    "latest": {
+     "month": "2026-10",
+     "received": 105,
+     "resolved": 107,
+     "pending_end": 25
+    }
+   },
+   "nse_complaints": {
+    "score": 10.0,
+    "rate_per_lakh": 0.85,
+    "avg_monthly": 57.3,
+    "active_clients": 6759106,
+    "months_used": [
+     "2026-10",
+     "2026-09",
+     "2026-08"
+    ],
+    "top_types": [
+     [
+      "V",
+      76
+     ],
+     [
+      "IX",
+      46
+     ],
+     [
+      "IV",
+      30
+     ]
+    ]
+   },
+   "official_combined_score": 9.9,
+   "regulatory_actions": {
+    "penalty": 0.47,
+    "orders": 38,
+    "penalty_lakh": 263.35,
+    "orders_per_10_lakh": 5.62,
+    "years": [
+     "2025-26",
+     "2026-27"
+    ]
+   },
+   "ucc_factor": {
+    "score": 7.27,
+    "data_month": "2026-10",
+    "active_clients": 6759106,
+    "total_ucc": 18034811,
+    "active_ratio_pct": 37.5,
+    "peer_median_ratio_pct": 18.2,
+    "growth_pct": -3.8,
+    "growth_basis": "12m",
+    "peer_median_growth_pct": -1.5,
+    "ratio_c": 1.0,
+    "growth_c": -0.09,
+    "adjustment": 0.0
+   }
+  },
+  {
+   "broker": "Sahi Broking",
+   "slug": "sahi-broking",
+   "overall_rating": 8.2,
+   "trend": "Improving",
+   "previous_rating": 7.7,
+   "rating_breakdown": {
+    "technical_reliability": 9.0,
+    "sentiment": 8.6,
+    "new_feature_response": 8.0,
+    "engagement": 9.8,
+    "support": 8.6,
+    "transparency": 6.0,
+    "historical_trend": 5.9,
+    "support_reviews": 8.7,
+    "transparency_base": 6.0,
+    "engagement_base": 9.4
+   },
+   "new_features": [],
+   "key_quotes": [
+    {
+     "quote": "never use this app.... suppose you set and SL 95 it will hit less 5 to six point... on there other hand if you set and target entry 1.05 it will trigger in 2.00 point entry.... also so slow exit process... if you exit @11.12 point it will exit your profit @10.... just vogus app waste of time and waste of your money",
+     "context": "Google Play review, 1★, 2026-11-27",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.aaritya.sahi_trade_app&hl=en_IN",
+     "platform": "other",
+     "broker": "Sahi Broking",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "Please introduce T day settlement of delivery sell order like others.",
+     "context": "Google Play review, 2★, 2026-11-27",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.aaritya.sahi_trade_app&hl=en_IN",
+     "platform": "other",
+     "broker": "Sahi Broking",
+     "sentimentScore": -0.5
+    },
+    {
+     "quote": "Everyone should use this application. It has so many useful features and options, and it's very easy to use. There is a lot you can do with it. I recommend that everyone open an account and start using it. I have one suggestion: There should be a Kill Switch option directly on the trading screen. As soon as I enter a trade, the Kill Switch option should be available right there. If my Stop Loss or Target is triggered, the Kill Switch should automatically activate immediately. It would be even",
+     "context": "Google Play review, 5★, 2026-11-28",
+     "sentiment": "positive",
+     "source_url": "https://play.google.com/store/apps/details?id=com.aaritya.sahi_trade_app&hl=en_IN",
+     "platform": "other",
+     "broker": "Sahi Broking",
+     "sentimentScore": 1.0
+    }
+   ],
+   "negative_themes": [
+    {
+     "theme": "Performance",
+     "count": 2,
+     "severity": "low",
+     "example_quotes": [
+      "total farji sale Delhi ke chor he 1 rs ka trial bataker choro ne mere account se 2799 rs nikal diye or refund nahi kar rahe he na call na permission li or autop",
+      "never use this app.... suppose you set and SL 95 it will hit less 5 to six point... on there other hand if you set and target entry 1.05 it will trigger in 2.00"
+     ]
+    },
+    {
+     "theme": "Support",
+     "count": 2,
+     "severity": "low",
+     "example_quotes": [
+      "total farji sale Delhi ke chor he 1 rs ka trial bataker choro ne mere account se 2799 rs nikal diye or refund nahi kar rahe he na call na permission li or autop",
+      "One of the worst experience in my lifetime. Very worst platform, don't install or don't use, very poor customer support, mismatch of trade execution."
+     ]
+    },
+    {
+     "theme": "Reliability",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "total farji sale Delhi ke chor he 1 rs ka trial bataker choro ne mere account se 2799 rs nikal diye or refund nahi kar rahe he na call na permission li or autop"
+     ]
+    },
+    {
+     "theme": "Features/Gaps",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "bin faltu me add ati he esko band kro"
+     ]
+    },
+    {
+     "theme": "Other",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "Please introduce T day settlement of delivery sell order like others."
+     ]
+    }
+   ],
+   "technical_issues": [
+    {
+     "broker": "Sahi Broking",
+     "description": "Reliability: 1 of last 60 Play reviews report it",
+     "severity": "low",
+     "issue_type": "platform_wide",
+     "volume": 1,
+     "first_seen": "2026-11-28",
+     "last_seen": "2026-11-28"
+    },
+    {
+     "broker": "Sahi Broking",
+     "description": "Performance: 2 of last 60 Play reviews report it",
+     "severity": "low",
+     "issue_type": "feature_specific",
+     "volume": 2,
+     "first_seen": "2026-11-27",
+     "last_seen": "2026-11-28"
+    }
+   ],
+   "watch_items": [],
+   "confidence": "High",
+   "sample": {
+    "play_reviews": 60,
+    "in_week": 60,
+    "from_date": "2026-11-27",
+    "to_date": "2026-11-29"
+   },
+   "official_complaints": {
+    "score": 8.4,
+    "rate_per_lakh": 3.68,
+    "rate_score": 9.3,
+    "resolution_rate": 61.0,
+    "months_used": [
+     "2026-07",
+     "2026-08",
+     "2026-09"
+    ],
+    "target_month": "2026-10",
+    "stale": true,
+    "avg_monthly_received": 10.3,
+    "active_clients": 281028,
+    "latest": {
+     "month": "2026-09",
+     "received": 16,
+     "resolved": 10,
+     "pending_end": 16
+    }
+   },
+   "nse_complaints": {
+    "score": 8.5,
+    "rate_per_lakh": 2.54,
+    "avg_monthly": 8.0,
+    "active_clients": 315400,
+    "months_used": [
+     "2026-10",
+     "2026-09",
+     "2026-08"
+    ],
+    "top_types": [
+     [
+      "V",
+      14
+     ],
+     [
+      "IX",
+      5
+     ],
+     [
+      "I",
+      3
+     ]
+    ]
+   },
+   "official_combined_score": 8.45,
+   "regulatory_actions": {
+    "penalty": 0.0,
+    "orders": 0,
+    "penalty_lakh": 0,
+    "orders_per_10_lakh": 0.0,
+    "years": [
+     "2025-26",
+     "2026-27"
+    ]
+   },
+   "ucc_factor": {
+    "score": 10.0,
+    "data_month": "2026-10",
+    "active_clients": 315400,
+    "total_ucc": 357624,
+    "active_ratio_pct": 88.2,
+    "peer_median_ratio_pct": 18.2,
+    "growth_pct": 507.5,
+    "growth_basis": "12m",
+    "peer_median_growth_pct": -1.5,
+    "ratio_c": 1.0,
+    "growth_c": 1.0,
+    "adjustment": 0.4
+   }
+  },
+  {
+   "broker": "Fyers",
+   "slug": "fyers",
+   "overall_rating": 7.7,
+   "trend": "Stable",
+   "previous_rating": 7.8,
+   "rating_breakdown": {
+    "technical_reliability": 9.5,
+    "sentiment": 9.0,
+    "new_feature_response": 6.0,
+    "engagement": 8.5,
+    "support": 8.2,
+    "transparency": 5.5,
+    "historical_trend": 4.8,
+    "support_reviews": 9.8,
+    "transparency_base": 6.5,
+    "engagement_base": 8.6
+   },
+   "new_features": [],
+   "key_quotes": [
+    {
+     "quote": "Useful features for managing trading activities..",
+     "context": "Google Play review, 1★, 2026-11-29",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.fyers.trader&hl=en_IN",
+     "platform": "other",
+     "broker": "Fyers",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "app size is too much heavy",
+     "context": "Google Play review, 1★, 2026-11-28",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.fyers.trader&hl=en_IN",
+     "platform": "other",
+     "broker": "Fyers",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "Different order types provide flexible choices..",
+     "context": "Google Play review, 5★, 2026-11-29",
+     "sentiment": "positive",
+     "source_url": "https://play.google.com/store/apps/details?id=com.fyers.trader&hl=en_IN",
+     "platform": "other",
+     "broker": "Fyers",
+     "sentimentScore": 1.0
+    }
+   ],
+   "negative_themes": [
+    {
+     "theme": "Features/Gaps",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "Useful features for managing trading activities..",
+      "Useful features for options market analysis.."
+     ]
+    },
+    {
+     "theme": "Other",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "app size is too much heavy",
+      "disgusting"
+     ]
+    },
+    {
+     "theme": "Performance",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "smart script chart lagging issue even high speed internet, smart script drawing tools option not available...if u change smart script chart as same as trader ch"
+     ]
+    },
+    {
+     "theme": "UX",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "smart script chart lagging issue even high speed internet, smart script drawing tools option not available...if u change smart script chart as same as trader ch"
+     ]
+    }
+   ],
+   "technical_issues": [
+    {
+     "broker": "Fyers",
+     "description": "Performance: 1 of last 60 Play reviews report it",
+     "severity": "low",
+     "issue_type": "feature_specific",
+     "volume": 1,
+     "first_seen": "2026-11-28",
+     "last_seen": "2026-11-28"
+    }
+   ],
+   "watch_items": [],
+   "confidence": "High",
+   "sample": {
+    "play_reviews": 60,
+    "in_week": 60,
+    "from_date": "2026-11-27",
+    "to_date": "2026-11-29"
+   },
+   "official_complaints": {
+    "score": null,
+    "status": "not published"
+   },
+   "nse_complaints": {
+    "score": 6.5,
+    "rate_per_lakh": 4.51,
+    "avg_monthly": 9.0,
+    "active_clients": 199413,
+    "months_used": [
+     "2026-10",
+     "2026-09",
+     "2026-08"
+    ],
+    "top_types": [
+     [
+      "V",
+      18
+     ],
+     [
+      "IV",
+      6
+     ],
+     [
+      "IX",
+      2
+     ]
+    ]
+   },
+   "official_combined_score": 6.5,
+   "regulatory_actions": {
+    "penalty": 1.0,
+    "orders": 8,
+    "penalty_lakh": 0.93,
+    "orders_per_10_lakh": 40.12,
+    "years": [
+     "2025-26",
+     "2026-27"
+    ]
+   },
+   "ucc_factor": {
+    "score": 4.74,
+    "data_month": "2026-10",
+    "active_clients": 199413,
+    "total_ucc": 1065788,
+    "active_ratio_pct": 18.7,
+    "peer_median_ratio_pct": 18.2,
+    "growth_pct": -5.5,
+    "growth_basis": "12m",
+    "peer_median_growth_pct": -1.5,
+    "ratio_c": 0.06,
+    "growth_c": -0.16,
+    "adjustment": -0.1
+   }
+  },
+  {
+   "broker": "Angel One",
+   "slug": "angel-one",
+   "overall_rating": 7.7,
+   "trend": "Stable",
+   "previous_rating": 7.6,
+   "rating_breakdown": {
+    "technical_reliability": 8.5,
+    "sentiment": 8.1,
+    "new_feature_response": 6.0,
+    "engagement": 9.8,
+    "support": 9.2,
+    "transparency": 5.0,
+    "historical_trend": 5.1,
+    "support_reviews": 9.3,
+    "transparency_base": 5.5,
+    "engagement_base": 9.8
+   },
+   "new_features": [],
+   "key_quotes": [
+    {
+     "quote": "वह सेवा या उत्पाद के बदले मे ं बहुत अधिक शुल्क वसूलते हैं, जो कि काफी महंगा है।",
+     "context": "Google Play review, 1★, 2026-11-29",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.msf.angelmobile&hl=en_IN",
+     "platform": "other",
+     "broker": "Angel One",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "Heavy brokerage charges I don't recommend any one now for angel broking",
+     "context": "Google Play review, 1★, 2026-11-28",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.msf.angelmobile&hl=en_IN",
+     "platform": "other",
+     "broker": "Angel One",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "Good app useful and simple interface .",
+     "context": "Google Play review, 5★, 2026-11-29",
+     "sentiment": "positive",
+     "source_url": "https://play.google.com/store/apps/details?id=com.msf.angelmobile&hl=en_IN",
+     "platform": "other",
+     "broker": "Angel One",
+     "sentimentScore": 1.0
+    }
+   ],
+   "negative_themes": [
+    {
+     "theme": "Other",
+     "count": 4,
+     "severity": "medium",
+     "example_quotes": [
+      "app not shown correctly",
+      "nice"
+     ]
+    },
+    {
+     "theme": "Reliability",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "it's a fraud application which is used by some company who tells you in starting to give a job of a tellecaller then they say to open a demat account on this ap",
+      "tab me ye to open bhi nhi ho raha hai , even i tried to login from Google in tab but didn't open only for mobile app , company need to work on this"
+     ]
+    },
+    {
+     "theme": "Performance",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "it's a fraud application which is used by some company who tells you in starting to give a job of a tellecaller then they say to open a demat account on this ap"
+     ]
+    },
+    {
+     "theme": "Transparency",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "it's a fraud application which is used by some company who tells you in starting to give a job of a tellecaller then they say to open a demat account on this ap"
+     ]
+    },
+    {
+     "theme": "Support",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "very poor experience by angle one referral system, I shared angle one to another one but I can't get and referral reward, talked with customer support they expl"
+     ]
+    },
+    {
+     "theme": "Charges",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "Heavy brokerage charges I don't recommend any one now for angel broking"
+     ]
+    }
+   ],
+   "technical_issues": [
+    {
+     "broker": "Angel One",
+     "description": "Reliability: 3 of last 60 Play reviews report it",
+     "severity": "medium",
+     "issue_type": "platform_wide",
+     "volume": 3,
+     "first_seen": "2026-11-28",
+     "last_seen": "2026-11-29"
+    },
+    {
+     "broker": "Angel One",
+     "description": "Performance: 1 of last 60 Play reviews report it",
+     "severity": "low",
+     "issue_type": "feature_specific",
+     "volume": 1,
+     "first_seen": "2026-11-29",
+     "last_seen": "2026-11-29"
+    }
+   ],
+   "watch_items": [],
+   "confidence": "High",
+   "sample": {
+    "play_reviews": 60,
+    "in_week": 60,
+    "from_date": "2026-11-28",
+    "to_date": "2026-11-29"
+   },
+   "official_complaints": {
+    "score": null,
+    "status": "not published"
+   },
+   "nse_complaints": {
+    "score": 9.2,
+    "rate_per_lakh": 1.78,
+    "avg_monthly": 124.7,
+    "active_clients": 6998516,
+    "months_used": [
+     "2026-10",
+     "2026-09",
+     "2026-08"
+    ],
+    "top_types": [
+     [
+      "V",
+      218
+     ],
+     [
+      "IV",
+      69
+     ],
+     [
+      "IX",
+      69
+     ]
+    ]
+   },
+   "official_combined_score": 9.2,
+   "regulatory_actions": {
+    "penalty": 0.48,
+    "orders": 40,
+    "penalty_lakh": 32.65,
+    "orders_per_10_lakh": 5.72,
+    "years": [
+     "2025-26",
+     "2026-27"
+    ]
+   },
+   "ucc_factor": {
+    "score": 5.22,
+    "data_month": "2026-10",
+    "active_clients": 6998516,
+    "total_ucc": 39655653,
+    "active_ratio_pct": 17.6,
+    "peer_median_ratio_pct": 18.2,
+    "growth_pct": 2.2,
+    "growth_basis": "12m",
+    "peer_median_growth_pct": -1.5,
+    "ratio_c": -0.06,
+    "growth_c": 0.14,
+    "adjustment": 0.0
+   }
+  },
+  {
+   "broker": "Kotak Securities",
+   "slug": "kotak-securities",
+   "overall_rating": 7.1,
+   "trend": "Stable",
+   "previous_rating": 6.8,
+   "rating_breakdown": {
+    "technical_reliability": 6.5,
+    "sentiment": 6.9,
+    "new_feature_response": 6.0,
+    "engagement": 9.8,
+    "support": 8.3,
+    "transparency": 5.9,
+    "historical_trend": 5.5,
+    "support_reviews": 9.3,
+    "transparency_base": 6.7,
+    "engagement_base": 9.8
+   },
+   "new_features": [],
+   "key_quotes": [
+    {
+     "quote": "worst experience from a trading app i placed an buy order on market then exited but the exit order gets placed on limit what the hell is this. the biggest issue it only happens in loss making trades only!!!!! never ever going to install this app or never ever going to recommend it to anyone.dont install seeing the add of 10 per lot",
+     "context": "Google Play review, 1★, 2026-11-25",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.kotak.neo&hl=en_IN",
+     "platform": "other",
+     "broker": "Kotak Securities",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "Glitch number 1 broker, even stop losses even the price is above the stop loss of 30+ points, if you have any concern with the support team no one could help you. Also when you entered the market price that also entered above 1 point above the current price .... if google has - star that deserved this broker.",
+     "context": "Google Play review, 1★, 2026-11-25",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.kotak.neo&hl=en_IN",
+     "platform": "other",
+     "broker": "Kotak Securities",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "Many users facing problem while using d app from last 7 days like if we want to edit some stocks from whatchlist like arranging up and down by choice its not get saved and also facing problem of adding new stocks in whatchlist Still Facing Problems",
+     "context": "Google Play review, 5★, 2026-11-26",
+     "sentiment": "positive",
+     "source_url": "https://play.google.com/store/apps/details?id=com.kotak.neo&hl=en_IN",
+     "platform": "other",
+     "broker": "Kotak Securities",
+     "sentimentScore": 1.0
+    }
+   ],
+   "negative_themes": [
+    {
+     "theme": "Other",
+     "count": 7,
+     "severity": "high",
+     "example_quotes": [
+      "Pure Thieves to say the least...If you want to ruin yourself , this is the app and Kotak is the company to be...",
+      "not good call no one receive call always they put voicemail no return call"
+     ]
+    },
+    {
+     "theme": "Reliability",
+     "count": 5,
+     "severity": "medium",
+     "example_quotes": [
+      "very bad app, technical team permanently sleeping",
+      "chart is not working properly very irritating when i open chart all trades notifications coming on top i cant change timeframe bcoz notifications its very diffi"
+     ]
+    },
+    {
+     "theme": "Performance",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "chart is not working properly very irritating when i open chart all trades notifications coming on top i cant change timeframe bcoz notifications its very diffi",
+      "most pathetic trading platform... yar ye chal ne se jyada hang hota he. i lost so much money because of its application hang.. never try it.."
+     ]
+    },
+    {
+     "theme": "Features/Gaps",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "facing problem watch list edit & save option from last 7 days. After inform many times no solution receive till now. After Trying differents mobiles the same pr",
+      "worst experience from a trading app i placed an buy order on market then exited but the exit order gets placed on limit what the hell is this. the biggest issue"
+     ]
+    },
+    {
+     "theme": "UX",
+     "count": 2,
+     "severity": "low",
+     "example_quotes": [
+      "chart is not working properly very irritating when i open chart all trades notifications coming on top i cant change timeframe bcoz notifications its very diffi",
+      "index option chart not load properly. order taking fast."
+     ]
+    },
+    {
+     "theme": "Charges",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "hidden charges heavy"
+     ]
+    },
+    {
+     "theme": "Support",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "Glitch number 1 broker, even stop losses even the price is above the stop loss of 30+ points, if you have any concern with the support team no one could help yo"
+     ]
+    }
+   ],
+   "technical_issues": [
+    {
+     "broker": "Kotak Securities",
+     "description": "Reliability: 5 of last 60 Play reviews report it",
+     "severity": "medium",
+     "issue_type": "platform_wide",
+     "volume": 5,
+     "first_seen": "2026-11-23",
+     "last_seen": "2026-11-27"
+    },
+    {
+     "broker": "Kotak Securities",
+     "description": "Performance: 3 of last 60 Play reviews report it",
+     "severity": "medium",
+     "issue_type": "feature_specific",
+     "volume": 3,
+     "first_seen": "2026-11-25",
+     "last_seen": "2026-11-26"
+    }
+   ],
+   "watch_items": [],
+   "confidence": "High",
+   "sample": {
+    "play_reviews": 60,
+    "in_week": 60,
+    "from_date": "2026-11-23",
+    "to_date": "2026-11-29"
+   },
+   "official_complaints": {
+    "score": 6.6,
+    "rate_per_lakh": 13.22,
+    "rate_score": 5.5,
+    "resolution_rate": 92.8,
+    "months_used": [
+     "2026-08",
+     "2026-09",
+     "2026-10"
+    ],
+    "target_month": "2026-10",
+    "stale": false,
+    "avg_monthly_received": 184.0,
+    "active_clients": 1391840,
+    "latest": {
+     "month": "2026-10",
+     "received": 196,
+     "resolved": 184,
+     "pending_end": 46
+    }
+   },
+   "nse_complaints": {
+    "score": 8.2,
+    "rate_per_lakh": 2.75,
+    "avg_monthly": 38.7,
+    "active_clients": 1404735,
+    "months_used": [
+     "2026-10",
+     "2026-09",
+     "2026-08"
+    ],
+    "top_types": [
+     [
+      "V",
+      61
+     ],
+     [
+      "IV",
+      31
+     ],
+     [
+      "IX",
+      13
+     ]
+    ]
+   },
+   "official_combined_score": 7.4,
+   "regulatory_actions": {
+    "penalty": 0.84,
+    "orders": 25,
+    "penalty_lakh": 56.77,
+    "orders_per_10_lakh": 17.8,
+    "years": [
+     "2025-26",
+     "2026-27"
+    ]
+   },
+   "ucc_factor": {
+    "score": 5.41,
+    "data_month": "2026-10",
+    "active_clients": 1404735,
+    "total_ucc": 7469769,
+    "active_ratio_pct": 18.8,
+    "peer_median_ratio_pct": 18.2,
+    "growth_pct": 0.9,
+    "growth_basis": "12m",
+    "peer_median_growth_pct": -1.5,
+    "ratio_c": 0.07,
+    "growth_c": 0.09,
+    "adjustment": 0.0
+   }
+  },
+  {
+   "broker": "ICICI Direct",
+   "slug": "icici-direct",
+   "overall_rating": 6.5,
+   "trend": "Improving",
+   "previous_rating": 6.1,
+   "rating_breakdown": {
+    "technical_reliability": 4.5,
+    "sentiment": 6.2,
+    "new_feature_response": 6.0,
+    "engagement": 9.6,
+    "support": 8.1,
+    "transparency": 5.2,
+    "historical_trend": 5.6,
+    "support_reviews": 8.7,
+    "transparency_base": 5.6,
+    "engagement_base": 9.4
+   },
+   "new_features": [],
+   "key_quotes": [
+    {
+     "quote": "App is completely broken after the latest November 2026 update. As soon as I enter my User ID and PIN, the app instantly crashes and exits (\"screens out\") without any error message. Standard troubleshooting including a clean uninstall/reinstall and wiping the Gboard cache/storage data—completely failed to resolve the issue. Problem resolved after recent Nov26 update. Thanks",
+     "context": "Google Play review, 1★, 2026-11-28",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.icicidirect.idirectsuper&hl=en_IN",
+     "platform": "other",
+     "broker": "ICICI Direct",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "Worst app. The UI is pathetic. Immediately after logging in a promotional message pops up. Sometimes it is about the ICICI Bank fixed deposit. It shows the kind of intention this platform is developed with. This is not a social media application to promote totally irrelevant products. Keep it nimble and clean.",
+     "context": "Google Play review, 1★, 2026-11-26",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.icicidirect.idirectsuper&hl=en_IN",
+     "platform": "other",
+     "broker": "ICICI Direct",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "Extremely Poor Customer Service – ICICI Direct I have been using ICICI Direct for trading, but my recent experience with their customer support has been extremely disappointing. For the last several days, I have been facing unresolved technical issues with the trading application. Despite repeated follow-ups with the Relationship Manager and helpdesk, no satisfactory resolution has been provided. Even the escalation process has been frustrating, with no effective response or accountability.",
+     "context": "Google Play review, 5★, 2026-11-23",
+     "sentiment": "positive",
+     "source_url": "https://play.google.com/store/apps/details?id=com.icicidirect.idirectsuper&hl=en_IN",
+     "platform": "other",
+     "broker": "ICICI Direct",
+     "sentimentScore": 1.0
+    }
+   ],
+   "negative_themes": [
+    {
+     "theme": "Reliability",
+     "count": 10,
+     "severity": "high",
+     "example_quotes": [
+      "App is completely broken after the latest November 2026 update. As soon as I enter my User ID and PIN, the app instantly crashes and exits (\"screens out\") witho",
+      "App not opening.Not happy with Hopeless app.I have lost money due to app not working.Gutter Service."
+     ]
+    },
+    {
+     "theme": "Other",
+     "count": 4,
+     "severity": "medium",
+     "example_quotes": [
+      "waste app most of the time it is maintaince. it's very poor. yearly 100 days app will not work.",
+      "issue in log in"
+     ]
+    },
+    {
+     "theme": "UX",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "Worst app. The UI is pathetic. Immediately after logging in a promotional message pops up. Sometimes it is about the ICICI Bank fixed deposit. It shows the kind",
+      "Recently seeing too many stupid and irritating pop ups even on paid plans."
+     ]
+    },
+    {
+     "theme": "Performance",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "slowly",
+      "The new app version is very very pathetic slow candel pattern holiday week and after 5 pm to 11.55 pm candel not working poor service"
+     ]
+    },
+    {
+     "theme": "Support",
+     "count": 2,
+     "severity": "low",
+     "example_quotes": [
+      "Worst app i have ever seen. whenever i want to perform an action i have to reach out to customer care because the app is just for show and doesn't work at all.",
+      "After logging in taking back to home screen without any error message. Also wrote mail to helpdesk with screen shot but no reply with any solution"
+     ]
+    },
+    {
+     "theme": "Charges",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "Very Bad. they have taken 5k charges for 9.67% MTF but now automatically it becomes 12% cheating at high level never take any plan as there is no guarantee of c"
+     ]
+    },
+    {
+     "theme": "Transparency",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "Very Bad. they have taken 5k charges for 9.67% MTF but now automatically it becomes 12% cheating at high level never take any plan as there is no guarantee of c"
+     ]
+    }
+   ],
+   "technical_issues": [
+    {
+     "broker": "ICICI Direct",
+     "description": "Reliability: 10 of last 60 Play reviews report it",
+     "severity": "high",
+     "issue_type": "platform_wide",
+     "volume": 10,
+     "first_seen": "2026-11-22",
+     "last_seen": "2026-11-28"
+    },
+    {
+     "broker": "ICICI Direct",
+     "description": "Performance: 3 of last 60 Play reviews report it",
+     "severity": "medium",
+     "issue_type": "feature_specific",
+     "volume": 3,
+     "first_seen": "2026-11-23",
+     "last_seen": "2026-11-25"
+    }
+   ],
+   "watch_items": [],
+   "confidence": "High",
+   "sample": {
+    "play_reviews": 60,
+    "in_week": 54,
+    "from_date": "2026-11-21",
+    "to_date": "2026-11-29"
+   },
+   "official_complaints": {
+    "score": 7.2,
+    "rate_per_lakh": 11.93,
+    "rate_score": 6.0,
+    "resolution_rate": 98.4,
+    "months_used": [
+     "2026-08",
+     "2026-09",
+     "2026-10"
+    ],
+    "target_month": "2026-10",
+    "stale": false,
+    "avg_monthly_received": 257.7,
+    "active_clients": 2160619,
+    "latest": {
+     "month": "2026-10",
+     "received": 217,
+     "resolved": 229,
+     "pending_end": 13
+    }
+   },
+   "nse_complaints": {
+    "score": 7.7,
+    "rate_per_lakh": 3.3,
+    "avg_monthly": 71.3,
+    "active_clients": 2164341,
+    "months_used": [
+     "2026-10",
+     "2026-09",
+     "2026-08"
+    ],
+    "top_types": [
+     [
+      "V",
+      121
+     ],
+     [
+      "IX",
+      35
+     ],
+     [
+      "IV",
+      34
+     ]
+    ]
+   },
+   "official_combined_score": 7.45,
+   "regulatory_actions": {
+    "penalty": 0.36,
+    "orders": 7,
+    "penalty_lakh": 1.3,
+    "orders_per_10_lakh": 3.23,
+    "years": [
+     "2025-26",
+     "2026-27"
+    ]
+   },
+   "ucc_factor": {
+    "score": 5.63,
+    "data_month": "2026-10",
+    "active_clients": 2164341,
+    "total_ucc": 12942453,
+    "active_ratio_pct": 16.7,
+    "peer_median_ratio_pct": 18.2,
+    "growth_pct": 8.9,
+    "growth_basis": "12m",
+    "peer_median_growth_pct": -1.5,
+    "ratio_c": -0.16,
+    "growth_c": 0.41,
+    "adjustment": 0.2
+   }
+  },
+  {
+   "broker": "Upstox",
+   "slug": "upstox",
+   "overall_rating": 6.1,
+   "trend": "Declining",
+   "previous_rating": 6.5,
+   "rating_breakdown": {
+    "technical_reliability": 6.5,
+    "sentiment": 5.4,
+    "new_feature_response": 6.0,
+    "engagement": 8.3,
+    "support": 5.9,
+    "transparency": 5.5,
+    "historical_trend": 4.4,
+    "support_reviews": 4.7,
+    "transparency_base": 6.5,
+    "engagement_base": 9.1
+   },
+   "new_features": [],
+   "key_quotes": [
+    {
+     "quote": "When trying to open (new) accounts of family members through referrals, Upstox is sending me messages telling that for some reasons I won't be getting the refferal rewards, out of 3 refferals 2 refferals were rejected, so now I have decided to and will uninstall all their 3 upstox accounts and will use another broker for investing in share market. Also I am planning to discontinue and switch my portfolio to another broker app.",
+     "context": "Google Play review, 1★, 2026-11-24",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=in.upstox.app&hl=en_IN",
+     "platform": "other",
+     "broker": "Upstox",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "in option chain while opening option it show upstox ai in status tabwhile update the latest version it's not showing it removed in latest version",
+     "context": "Google Play review, 2★, 2026-11-27",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=in.upstox.app&hl=en_IN",
+     "platform": "other",
+     "broker": "Upstox",
+     "sentimentScore": -0.5
+    },
+    {
+     "quote": "everything is best in this app but for option traders add any kill switch button to stop trading of future and option for that day and it will automatically start next morning",
+     "context": "Google Play review, 5★, 2026-11-27",
+     "sentiment": "positive",
+     "source_url": "https://play.google.com/store/apps/details?id=in.upstox.app&hl=en_IN",
+     "platform": "other",
+     "broker": "Upstox",
+     "sentimentScore": 1.0
+    }
+   ],
+   "negative_themes": [
+    {
+     "theme": "Other",
+     "count": 9,
+     "severity": "high",
+     "example_quotes": [
+      "waste app don't use",
+      "not easy to use"
+     ]
+    },
+    {
+     "theme": "Support",
+     "count": 8,
+     "severity": "high",
+     "example_quotes": [
+      "very bad experience.the app has glitch and the company won't admit it and traders are the ones who suffer the loss.customer care is very bad",
+      "The basics of this app are not right and they keep updating on a weekly or early basis without informing their customers and as per response received the first "
+     ]
+    },
+    {
+     "theme": "Performance",
+     "count": 5,
+     "severity": "medium",
+     "example_quotes": [
+      "Friends, please be especially Up Stock is a useless app which should never be downloaded. AMC charges are being charged which was earlier said not to be charged",
+      "app slow hai"
+     ]
+    },
+    {
+     "theme": "Reliability",
+     "count": 4,
+     "severity": "medium",
+     "example_quotes": [
+      "Friends, please be especially Up Stock is a useless app which should never be downloaded. AMC charges are being charged which was earlier said not to be charged",
+      "very bad experience.the app has glitch and the company won't admit it and traders are the ones who suffer the loss.customer care is very bad"
+     ]
+    },
+    {
+     "theme": "Charges",
+     "count": 4,
+     "severity": "medium",
+     "example_quotes": [
+      "Friends, please be especially Up Stock is a useless app which should never be downloaded. AMC charges are being charged which was earlier said not to be charged",
+      "The Worst trading platform, huge charges and hidden charges, undisclosed charges , i request everyone please don't use this trading platform, save your hard ear"
+     ]
+    },
+    {
+     "theme": "Features/Gaps",
+     "count": 4,
+     "severity": "medium",
+     "example_quotes": [
+      "Friends, please be especially Up Stock is a useless app which should never be downloaded. AMC charges are being charged which was earlier said not to be charged",
+      "The basics of this app are not right and they keep updating on a weekly or early basis without informing their customers and as per response received the first "
+     ]
+    },
+    {
+     "theme": "Transparency",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "The basics of this app are not right and they keep updating on a weekly or early basis without informing their customers and as per response received the first ",
+      "no 1 scamer app only money lose,any time app crush not show market,and app market up this time app hang"
+     ]
+    }
+   ],
+   "technical_issues": [
+    {
+     "broker": "Upstox",
+     "description": "Reliability: 4 of last 60 Play reviews report it",
+     "severity": "medium",
+     "issue_type": "platform_wide",
+     "volume": 4,
+     "first_seen": "2026-11-24",
+     "last_seen": "2026-11-29"
+    },
+    {
+     "broker": "Upstox",
+     "description": "Performance: 5 of last 60 Play reviews report it",
+     "severity": "medium",
+     "issue_type": "feature_specific",
+     "volume": 5,
+     "first_seen": "2026-11-24",
+     "last_seen": "2026-11-29"
+    }
+   ],
+   "watch_items": [],
+   "confidence": "High",
+   "sample": {
+    "play_reviews": 60,
+    "in_week": 60,
+    "from_date": "2026-11-24",
+    "to_date": "2026-11-29"
+   },
+   "official_complaints": {
+    "score": 6.7,
+    "rate_per_lakh": 13.09,
+    "rate_score": 5.6,
+    "resolution_rate": 95.0,
+    "months_used": [
+     "2026-08",
+     "2026-09",
+     "2026-10"
+    ],
+    "target_month": "2026-10",
+    "stale": false,
+    "avg_monthly_received": 242.7,
+    "active_clients": 1854285,
+    "latest": {
+     "month": "2026-10",
+     "received": 295,
+     "resolved": 303,
+     "pending_end": 38
+    }
+   },
+   "nse_complaints": {
+    "score": 7.4,
+    "rate_per_lakh": 3.6,
+    "avg_monthly": 66.3,
+    "active_clients": 1842937,
+    "months_used": [
+     "2026-10",
+     "2026-09",
+     "2026-08"
+    ],
+    "top_types": [
+     [
+      "V",
+      97
+     ],
+     [
+      "IX",
+      45
+     ],
+     [
+      "IV",
+      30
+     ]
+    ]
+   },
+   "official_combined_score": 7.05,
+   "regulatory_actions": {
+    "penalty": 1.0,
+    "orders": 50,
+    "penalty_lakh": 42.74,
+    "orders_per_10_lakh": 27.13,
+    "years": [
+     "2025-26",
+     "2026-27"
+    ]
+   },
+   "ucc_factor": {
+    "score": 1.98,
+    "data_month": "2026-10",
+    "active_clients": 1842937,
+    "total_ucc": 19750654,
+    "active_ratio_pct": 9.3,
+    "peer_median_ratio_pct": 18.2,
+    "growth_pct": -7.3,
+    "growth_basis": "MoM x12",
+    "peer_median_growth_pct": -1.5,
+    "ratio_c": -0.97,
+    "growth_c": -0.24,
+    "adjustment": -0.8
+   }
+  },
+  {
+   "broker": "HDFC Sky",
+   "slug": "hdfc-sky",
+   "overall_rating": 5.8,
+   "trend": "Stable",
+   "previous_rating": 5.6,
+   "rating_breakdown": {
+    "technical_reliability": 4.5,
+    "sentiment": 5.3,
+    "new_feature_response": 6.0,
+    "engagement": 7.5,
+    "support": 7.3,
+    "transparency": 4.6,
+    "historical_trend": 5.3,
+    "support_reviews": 6.7,
+    "transparency_base": 5.3,
+    "engagement_base": 8.0
+   },
+   "new_features": [],
+   "key_quotes": [
+    {
+     "quote": "Worst experience with sky direct. Wrong pledges / incorrect debits / auto withdrawals / unnecessary auto payouts initiated by hdfc sky direct system. Due to this bad system behaviour, I have to manually deposit funds again, those same funds. Despite repeated complaints to support/helpdesk, no resolution provided. Kindly fix your sky direct system.",
+     "context": "Google Play review, 1★, 2026-11-03",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.cloudtradetech.sky&hl=en_IN",
+     "platform": "other",
+     "broker": "HDFC Sky",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": ". Don't jst Don't use it Don't use this app at all ..Everytime I face the same issue with withdrawing my balance..They never deposit the full amt placed by me..Sometimes their app shows different amt when buying & after selling they won't deposit the full amt in ur sky account..Guys don't use this app at all..They re eating it money slowly ..u wouldn't get it ....Worst app",
+     "context": "Google Play review, 1★, 2026-11-04",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.cloudtradetech.sky&hl=en_IN",
+     "platform": "other",
+     "broker": "HDFC Sky",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "HDFC Sky as well as HDFC Bank offers seamless 3-in-1 integration while also giving relationship benefits. Sky team should work more on making the app like Dhan. This combo is very lucky for my wealth and I will become a billionaire. 🤞",
+     "context": "Google Play review, 5★, 2026-11-16",
+     "sentiment": "positive",
+     "source_url": "https://play.google.com/store/apps/details?id=com.cloudtradetech.sky&hl=en_IN",
+     "platform": "other",
+     "broker": "HDFC Sky",
+     "sentimentScore": 1.0
+    }
+   ],
+   "negative_themes": [
+    {
+     "theme": "Reliability",
+     "count": 9,
+     "severity": "high",
+     "example_quotes": [
+      "there are many issues in your app 1st json error displayed on every hit 2nd there is no button to select maritual status 3rd after creating the account it's sho",
+      "yah app Ko Na download Karen yah fraud app Hai sabko lutati hai"
+     ]
+    },
+    {
+     "theme": "Other",
+     "count": 8,
+     "severity": "high",
+     "example_quotes": [
+      "not happy",
+      "If want to loose all money go with this app because even the point increase or decrease premium will reduce and you will never get profit. I took many screensho"
+     ]
+    },
+    {
+     "theme": "Support",
+     "count": 5,
+     "severity": "medium",
+     "example_quotes": [
+      "My amount is on hold from 3 to 4 days unable to place order also, and the customer support is worst , Thinking to close my account",
+      "support tamil launguge, no use hindi and english customer care service.no proper data updates"
+     ]
+    },
+    {
+     "theme": "Transparency",
+     "count": 4,
+     "severity": "medium",
+     "example_quotes": [
+      "yah app Ko Na download Karen yah fraud app Hai sabko lutati hai",
+      "No option to cancel Stoploss/Target Orders after manually exiting the psoition. You face uninitiated losses from Orders that should have been cancelled as soon "
+     ]
+    },
+    {
+     "theme": "Charges",
+     "count": 4,
+     "severity": "medium",
+     "example_quotes": [
+      "Please Avoid HDFC SKY! In my experience, HDFC SKY has been a very disappointing experience. I would strongly advise everyone to think twice before opening a tra",
+      "Do not use this. After selling shares, if the price drops, the loss is deducted from the profit. Shares are sold when their price rises, but if the price falls "
+     ]
+    },
+    {
+     "theme": "Performance",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "yah app Ko Na download Karen yah fraud app Hai sabko lutati hai",
+      "Worst app i ever used for trading. I raised a complain on my funds stuck in sky direct on 1st of november still not yet resoloved on the other side the customer"
+     ]
+    },
+    {
+     "theme": "Features/Gaps",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "No option to cancel Stoploss/Target Orders after manually exiting the psoition. You face uninitiated losses from Orders that should have been cancelled as soon ",
+      "why don't you provide the backtest result for algo trading. neither return option is updated. neither month wise return option drawdown. nothing is there. learn"
+     ]
+    },
+    {
+     "theme": "UX",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "3 rd class app chart is not working at all have you checked your chart is working in your app in any future and option chart is not working at all showing no da"
+     ]
+    }
+   ],
+   "technical_issues": [
+    {
+     "broker": "HDFC Sky",
+     "description": "Reliability: 9 of last 60 Play reviews report it",
+     "severity": "high",
+     "issue_type": "platform_wide",
+     "volume": 9,
+     "first_seen": "2026-10-27",
+     "last_seen": "2026-11-22"
+    },
+    {
+     "broker": "HDFC Sky",
+     "description": "Performance: 3 of last 60 Play reviews report it",
+     "severity": "medium",
+     "issue_type": "feature_specific",
+     "volume": 3,
+     "first_seen": "2026-11-04",
+     "last_seen": "2026-11-19"
+    }
+   ],
+   "watch_items": [],
+   "confidence": "Low",
+   "sample": {
+    "play_reviews": 60,
+    "in_week": 5,
+    "from_date": "2026-10-27",
+    "to_date": "2026-11-29"
+   },
+   "official_complaints": {
+    "score": 7.5,
+    "rate_per_lakh": 10.41,
+    "rate_score": 6.6,
+    "resolution_rate": 94.6,
+    "months_used": [
+     "2026-08",
+     "2026-09",
+     "2026-10"
+    ],
+    "target_month": "2026-10",
+    "stale": false,
+    "avg_monthly_received": 141.0,
+    "active_clients": 1353843,
+    "latest": {
+     "month": "2026-10",
+     "received": 74,
+     "resolved": 64,
+     "pending_end": 24
+    }
+   },
+   "nse_complaints": {
+    "score": 8.5,
+    "rate_per_lakh": 2.55,
+    "avg_monthly": 34.7,
+    "active_clients": 1360386,
+    "months_used": [
+     "2026-10",
+     "2026-09",
+     "2026-08"
+    ],
+    "top_types": [
+     [
+      "V",
+      57
+     ],
+     [
+      "IX",
+      19
+     ],
+     [
+      "IV",
+      15
+     ]
+    ]
+   },
+   "official_combined_score": 8.0,
+   "regulatory_actions": {
+    "penalty": 0.73,
+    "orders": 18,
+    "penalty_lakh": 18.29,
+    "orders_per_10_lakh": 13.23,
+    "years": [
+     "2025-26",
+     "2026-27"
+    ]
+   },
+   "ucc_factor": {
+    "score": 2.93,
+    "data_month": "2026-10",
+    "active_clients": 1360386,
+    "total_ucc": 10047007,
+    "active_ratio_pct": 13.5,
+    "peer_median_ratio_pct": 18.2,
+    "growth_pct": -9.4,
+    "growth_basis": "12m",
+    "peer_median_growth_pct": -1.5,
+    "ratio_c": -0.51,
+    "growth_c": -0.32,
+    "adjustment": -0.5
+   }
+  },
+  {
+   "broker": "Sharekhan",
+   "slug": "sharekhan",
+   "overall_rating": 5.6,
+   "trend": "Improving",
+   "previous_rating": 5.0,
+   "rating_breakdown": {
+    "technical_reliability": 5.0,
+    "sentiment": 2.9,
+    "new_feature_response": 6.0,
+    "engagement": 7.8,
+    "support": 7.3,
+    "transparency": 4.0,
+    "historical_trend": 6.0,
+    "support_reviews": 8.7,
+    "transparency_base": 5.0,
+    "engagement_base": 8.2
+   },
+   "new_features": [],
+   "key_quotes": [
+    {
+     "quote": "charges are more. without customer knowledge they increase the brokerages to higher side. when we request to reduce they changed for some time again they increases in background. They are not trustworthy. I recommend not to believe this it is a matter of trust. I feel this platform is not for huge investment there is no guarantee for your investments.",
+     "context": "Google Play review, 1★, 2026-10-15",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.sharekhan.androidsharemobile&hl=en_IN",
+     "platform": "other",
+     "broker": "Sharekhan",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "The value in the portfolio has not been updated again today. please check",
+     "context": "Google Play review, 2★, 2026-10-30",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.sharekhan.androidsharemobile&hl=en_IN",
+     "platform": "other",
+     "broker": "Sharekhan",
+     "sentimentScore": -0.5
+    },
+    {
+     "quote": "In sharekhan mobile application on the chart indicator overlaping are not possible. it is very bed.I think sharekhan solve this problem very fast and improve mobile application. it is very good for retail trader",
+     "context": "Google Play review, 5★, 2026-10-24",
+     "sentiment": "positive",
+     "source_url": "https://play.google.com/store/apps/details?id=com.sharekhan.androidsharemobile&hl=en_IN",
+     "platform": "other",
+     "broker": "Sharekhan",
+     "sentimentScore": 1.0
+    }
+   ],
+   "negative_themes": [
+    {
+     "theme": "Other",
+     "count": 20,
+     "severity": "critical",
+     "example_quotes": [
+      "Staff are not responsive",
+      "very woset in this app"
+     ]
+    },
+    {
+     "theme": "Reliability",
+     "count": 8,
+     "severity": "high",
+     "example_quotes": [
+      "application has a bug. when i put mobile down while app is open there is a menu open says \"FEEL IT SAY IT\" its quiet annoying. Hope you update it",
+      "can't find the option to Download Holding statement in application"
+     ]
+    },
+    {
+     "theme": "Charges",
+     "count": 7,
+     "severity": "high",
+     "example_quotes": [
+      "application has a bug. when i put mobile down while app is open there is a menu open says \"FEEL IT SAY IT\" its quiet annoying. Hope you update it",
+      "worst app. hidden charges by Sharekhan without any info. also not shown history"
+     ]
+    },
+    {
+     "theme": "Features/Gaps",
+     "count": 4,
+     "severity": "medium",
+     "example_quotes": [
+      "Index Options Price is too low. due to this I am facing loss in options... very poor price updation.",
+      "can't find the option to Download Holding statement in application"
+     ]
+    },
+    {
+     "theme": "Performance",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "can't find the option to Download Holding statement in application",
+      "charges are more. without customer knowledge they increase the brokerages to higher side. when we request to reduce they changed for some time again they increa"
+     ]
+    },
+    {
+     "theme": "Transparency",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "you are trapped once you add funds.they debit money from the balance as they wish.no transparancy.get ready to get looted",
+      "sharekhan merger with mstock soon sharekhan vadodara branch and mumbai office employees layoff. sharekhn inernal problem not hndle with management poor tade tig"
+     ]
+    },
+    {
+     "theme": "UX",
+     "count": 3,
+     "severity": "medium",
+     "example_quotes": [
+      "What a waste app.. simply they've a mobile interface with links embedded - each functionality redirects to web portals. Nonsense app always asks to update one o",
+      "Sharekhan mobile app futures chart & trade tiger Commodity futures chart never match, traders be cautious as both platforms chart don't match & indicators shows"
+     ]
+    },
+    {
+     "theme": "Support",
+     "count": 2,
+     "severity": "low",
+     "example_quotes": [
+      "Brokerage charges transparency nahi hai....Mai continuous 1800, 1900, 1880 profit book kia..but mera profit only 376, 426 , aise profit aaya..Customer care bolt",
+      "customer service very bad 😡🤬😡"
+     ]
+    }
+   ],
+   "technical_issues": [
+    {
+     "broker": "Sharekhan",
+     "description": "Reliability: 8 of last 60 Play reviews report it",
+     "severity": "high",
+     "issue_type": "platform_wide",
+     "volume": 8,
+     "first_seen": "2026-10-08",
+     "last_seen": "2026-11-27"
+    },
+    {
+     "broker": "Sharekhan",
+     "description": "Performance: 3 of last 60 Play reviews report it",
+     "severity": "medium",
+     "issue_type": "feature_specific",
+     "volume": 3,
+     "first_seen": "2026-10-08",
+     "last_seen": "2026-11-18"
+    }
+   ],
+   "watch_items": [],
+   "confidence": "Low",
+   "sample": {
+    "play_reviews": 60,
+    "in_week": 6,
+    "from_date": "2026-10-08",
+    "to_date": "2026-11-29"
+   },
+   "official_complaints": {
+    "score": 4.7,
+    "rate_per_lakh": 20.03,
+    "rate_score": 2.8,
+    "resolution_rate": 92.7,
+    "months_used": [
+     "2026-08",
+     "2026-09",
+     "2026-10"
+    ],
+    "target_month": "2026-10",
+    "stale": false,
+    "avg_monthly_received": 105.7,
+    "active_clients": 527503,
+    "latest": {
+     "month": "2026-10",
+     "received": 96,
+     "resolved": 101,
+     "pending_end": 25
+    }
+   },
+   "nse_complaints": {
+    "score": 7.1,
+    "rate_per_lakh": 3.91,
+    "avg_monthly": 20.7,
+    "active_clients": 529021,
+    "months_used": [
+     "2026-10",
+     "2026-09",
+     "2026-08"
+    ],
+    "top_types": [
+     [
+      "V",
+      35
+     ],
+     [
+      "IV",
+      14
+     ],
+     [
+      "IX",
+      9
+     ]
+    ]
+   },
+   "official_combined_score": 5.9,
+   "regulatory_actions": {
+    "penalty": 1.0,
+    "orders": 62,
+    "penalty_lakh": 21.9,
+    "orders_per_10_lakh": 117.2,
+    "years": [
+     "2025-26",
+     "2026-27"
+    ]
+   },
+   "ucc_factor": {
+    "score": 3.59,
+    "data_month": "2026-10",
+    "active_clients": 529021,
+    "total_ucc": 3700510,
+    "active_ratio_pct": 14.3,
+    "peer_median_ratio_pct": 18.2,
+    "growth_pct": -4.9,
+    "growth_basis": "12m",
+    "peer_median_growth_pct": -1.5,
+    "ratio_c": -0.43,
+    "growth_c": -0.14,
+    "adjustment": -0.4
+   }
+  },
+  {
+   "broker": "5Paisa",
+   "slug": "5paisa",
+   "overall_rating": 5.5,
+   "trend": "Stable",
+   "previous_rating": 5.4,
+   "rating_breakdown": {
+    "technical_reliability": 5.5,
+    "sentiment": 5.2,
+    "new_feature_response": 3.5,
+    "engagement": 7.8,
+    "support": 6.6,
+    "transparency": 4.0,
+    "historical_trend": 5.1,
+    "support_reviews": 7.3,
+    "transparency_base": 5.0,
+    "engagement_base": 8.7
+   },
+   "new_features": [],
+   "key_quotes": [
+    {
+     "quote": "5paisa AI is useless, not getting proper output. I am asking about stocks it's giving analysis of index or sector",
+     "context": "Google Play review, 1★, 2026-10-23",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.fivepaisa.trade&hl=en_IN",
+     "platform": "other",
+     "broker": "5Paisa",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "Notifications are there but it opens Nothing clicking on.",
+     "context": "Google Play review, 1★, 2026-10-30",
+     "sentiment": "negative",
+     "source_url": "https://play.google.com/store/apps/details?id=com.fivepaisa.trade&hl=en_IN",
+     "platform": "other",
+     "broker": "5Paisa",
+     "sentimentScore": -1.0
+    },
+    {
+     "quote": "Main subah office jaane se pehle trade karta hu, aur ye trading app itna fast chalta hai ki bus me b order laga deta hu, ab tak koi random error nahi aaya.",
+     "context": "Google Play review, 5★, 2026-10-15",
+     "sentiment": "positive",
+     "source_url": "https://play.google.com/store/apps/details?id=com.fivepaisa.trade&hl=en_IN",
+     "platform": "other",
+     "broker": "5Paisa",
+     "sentimentScore": 1.0
+    }
+   ],
+   "negative_themes": [
+    {
+     "theme": "Other",
+     "count": 13,
+     "severity": "critical",
+     "example_quotes": [
+      "not flying to New app what is the new update and unable see my holding",
+      "ok"
+     ]
+    },
+    {
+     "theme": "Reliability",
+     "count": 8,
+     "severity": "high",
+     "example_quotes": [
+      "Why force to use new app??? If the same is not rectified then, I am going to shift my demat account.",
+      "Very frustrating app since more than 1 month now and I m unable to login on app have tried multiple times even tried by resetting the pin every time login faile"
+     ]
+    },
+    {
+     "theme": "Support",
+     "count": 4,
+     "severity": "medium",
+     "example_quotes": [
+      "worst application and website,including me many of the customers can't place order more than 2 hours after market opens today,the early expiry was also today on",
+      "don't download,bakvas application me last 1 month se download karke betha hu abhi tak mera kyc very nahi kar rahe ye bakvas log..mera koi n koi foulte nikalte r"
+     ]
+    },
+    {
+     "theme": "Performance",
+     "count": 4,
+     "severity": "medium",
+     "example_quotes": [
+      "don't download,bakvas application me last 1 month se download karke betha hu abhi tak mera kyc very nahi kar rahe ye bakvas log..mera koi n koi foulte nikalte r",
+      "don't use this app , worst processing time of our request , my account freezes when I try to unfreeze account they took 15 days to unfreeze and iam not using th"
+     ]
+    },
+    {
+     "theme": "UX",
+     "count": 2,
+     "severity": "low",
+     "example_quotes": [
+      "Please let us use old version. The UI is simple and easy to navigate. The new Alpha app looks messy and confusing. Atleast provide an option in Alpha app to swi",
+      "I don't want a new interface and I don't want to update the app. why am I being forced to do it. Its my prerogative. I choose not to update."
+     ]
+    },
+    {
+     "theme": "Features/Gaps",
+     "count": 2,
+     "severity": "low",
+     "example_quotes": [
+      "Please let us use old version. The UI is simple and easy to navigate. The new Alpha app looks messy and confusing. Atleast provide an option in Alpha app to swi",
+      "worst trading app it stuck wehen I going to add money and many buttons not working it say it has technical issue"
+     ]
+    },
+    {
+     "theme": "Charges",
+     "count": 1,
+     "severity": "low",
+     "example_quotes": [
+      "worst app ever, unnecessary charges"
+     ]
+    }
+   ],
+   "technical_issues": [
+    {
+     "broker": "5Paisa",
+     "description": "Reliability: 8 of last 60 Play reviews report it",
+     "severity": "high",
+     "issue_type": "platform_wide",
+     "volume": 8,
+     "first_seen": "2026-10-14",
+     "last_seen": "2026-11-26"
+    },
+    {
+     "broker": "5Paisa",
+     "description": "Performance: 4 of last 60 Play reviews report it",
+     "severity": "medium",
+     "issue_type": "feature_specific",
+     "volume": 4,
+     "first_seen": "2026-10-15",
+     "last_seen": "2026-11-21"
+    }
+   ],
+   "watch_items": [],
+   "confidence": "Low",
+   "sample": {
+    "play_reviews": 60,
+    "in_week": 10,
+    "from_date": "2026-10-13",
+    "to_date": "2026-11-29"
+   },
+   "official_complaints": {
+    "score": 3.0,
+    "rate_per_lakh": 46.29,
+    "rate_score": 0.0,
+    "resolution_rate": 98.9,
+    "months_used": [
+     "2026-06",
+     "2026-07",
+     "2026-08"
+    ],
+    "target_month": "2026-10",
+    "stale": true,
+    "avg_monthly_received": 148.7,
+    "active_clients": 321174,
+    "latest": {
+     "month": "2026-08",
+     "received": 26,
+     "resolved": 24,
+     "pending_end": 5
+    }
+   },
+   "nse_complaints": {
+    "score": 8.7,
+    "rate_per_lakh": 2.28,
+    "avg_monthly": 7.3,
+    "active_clients": 321263,
+    "months_used": [
+     "2026-10",
+     "2026-09",
+     "2026-08"
+    ],
+    "top_types": [
+     [
+      "V",
+      11
+     ],
+     [
+      "IX",
+      4
+     ],
+     [
+      "IV",
+      3
+     ]
+    ]
+   },
+   "official_combined_score": 5.85,
+   "regulatory_actions": {
+    "penalty": 1.0,
+    "orders": 22,
+    "penalty_lakh": 5.17,
+    "orders_per_10_lakh": 68.48,
+    "years": [
+     "2025-26",
+     "2026-27"
+    ]
+   },
+   "ucc_factor": {
+    "score": 1.41,
+    "data_month": "2026-10",
+    "active_clients": 321263,
+    "total_ucc": 5179798,
+    "active_ratio_pct": 6.2,
+    "peer_median_ratio_pct": 18.2,
+    "growth_pct": -12.3,
+    "growth_basis": "12m",
+    "peer_median_growth_pct": -1.5,
+    "ratio_c": -1.0,
+    "growth_c": -0.43,
+    "adjustment": -0.9
+   }
+  }
+ ],
+ "backfilled": true,
+ "industry_themes": {
+  "positive": [],
+  "negative": [],
+  "emerging": [],
+  "implications_for_socialcoffee": ""
+ },
+ "new_features_summary": [],
+ "watch_items_next_2_weeks": [],
+ "methodology_note": "Backfilled on 14 Dec 2026 with the same 7-parameter method as W44 (Tech 20%, Sentiment/New-feature/Engagement/Support 15% each, Historical 10%, Transparency 10%). Evidence: newest 60 Google Play reviews per broker as of the week's end (dated, India store). Technical reliability, Sentiment and Support are recomputed for the week; Engagement, Transparency and New-feature response are held at W44 values (no dated history). X/Reddit/App Store enrichment used in W44 is not available for past weeks. Confidence: High if 40+ of the 60 reviews fall inside the week, Medium 20-39, Low under 20. Support blends Official Complaints (50%): SEBI-mandated monthly investor-complaint disclosures per lakh NSE active clients (score 10-0.4x(rate-2), 70%) and resolution rate (30%), 3-month window of months published by the week's end. Official complaints = average of the broker-disclosure score and the NSE score (NSE Report 1A complaints per lakh NSE active clients, 3 months ending the week's data month, score 10-1.0x(rate-1)); if only one exists it is used alone. Transparency is reduced by min(1.0, 0.2 x sqrt(NSE penal orders per 10 lakh active clients) over the current and previous financial year) from Report 4A/4B. Engagement includes a UCC client-base adjustment (NSE Report 1C): active-client ratio (active / total UCC) vs the tracked-broker median and 12-month active-client growth (month-on-month x12 if no 12-month history) vs the median; ucc_score = 5 + 2.5 x ratio part + 2.5 x growth part, each part clamped to -1..+1; Engagement changes by 1.3 x (ucc_score - 5) / 5, i.e. at most +/-1.3 (overall at most +/-0.2). Brokers without 1C data are unchanged and flagged."
+}

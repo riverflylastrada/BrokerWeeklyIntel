@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   run-weekly-analysis:
@@ -48,6 +49,7 @@ jobs:
           python -m scripts.run_weekly
 
       - name: Official broker complaints (SEBI disclosures) refresh + blend into new week
+        id: official
         continue-on-error: true
         timeout-minutes: 20
         run: |
@@ -57,12 +59,14 @@ jobs:
           SEED_FIRST=1 python brokers/apply_official_complaints.py brokers/official_complaints.json $FILES || echo "official blend skipped"
 
       - name: Publish broker week to site (ingest -> weekly_reports)
+        id: publish
         env:
           INGEST_URL: ${{ secrets.INGEST_URL }}
           INGEST_TOKEN: ${{ secrets.INGEST_TOKEN }}
         run: python brokers/ingest_brokers.py
 
       - name: Bank Pulse weekly run (Apify low and slow, writes via ingest function)
+        id: banks
         working-directory: banks
         continue-on-error: true
         timeout-minutes: 180
@@ -75,6 +79,7 @@ jobs:
           python run_banks.py
 
       - name: PMS Pulse weekly run (SEBI monthly refresh + Apify low and slow, writes via ingest function)
+        id: pms
         working-directory: pms
         continue-on-error: true
         timeout-minutes: 150
@@ -102,3 +107,20 @@ jobs:
             reports/
             data/historical/latest.json
           retention-days: 90
+
+      - name: Alert on failure (opens or updates a GitHub issue)
+        if: always() && (failure() || steps.official.outcome == 'failure' || steps.publish.outcome == 'failure' || steps.banks.outcome == 'failure' || steps.pms.outcome == 'failure')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OFFICIAL: ${{ steps.official.outcome }}
+          PUBLISH: ${{ steps.publish.outcome }}
+          BANKS: ${{ steps.banks.outcome }}
+          PMS: ${{ steps.pms.outcome }}
+        run: |
+          TITLE="Weekly intel run failed - site scores may be stale"
+          BODY="Run: $RUN_URL
+          Step outcomes: official-complaints=$OFFICIAL, broker-publish=$PUBLISH, bank-pulse=$BANKS, pms=$PMS (main pipeline failing stops everything after it).
+          Common cause: expired or revoked Apify token (401). Replace the APIFY_API_TOKEN and APIFY_TOKEN repo secrets and re-run weekly-intel.yml."
+          N=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "\"$TITLE\" in:title" --json number -q '.[0].number')
+          if [ -n "$N" ]; then gh issue comment "$N" -R "$GITHUB_REPOSITORY" --body "$BODY"; else gh issue create -R "$GITHUB_REPOSITORY" --title "$TITLE" --body "$BODY"; fi

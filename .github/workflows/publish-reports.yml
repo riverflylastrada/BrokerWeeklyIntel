@@ -1,0 +1,37 @@
+name: Publish report files to the site (manual)
+
+# Re-publishes committed week reports through the site ingest function (idempotent upsert).
+# Use after a backfill or a missed publish. Secrets stay in GitHub; nothing is printed.
+on:
+  workflow_dispatch:
+    inputs:
+      broker_weeks:
+        description: 'Broker weeks to publish from data/historical, space separated (e.g. "2026-W45 2026-W46")'
+        required: false
+        default: ''
+      bank_weeks:
+        description: 'Bank weeks to publish from banks/backfill, space separated (e.g. "2026-W45 2026-W46")'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Publish
+        env:
+          INGEST_URL: ${{ secrets.INGEST_URL }}
+          INGEST_TOKEN: ${{ secrets.INGEST_TOKEN }}
+          BROKER_WEEKS: ${{ github.event.inputs.broker_weeks }}
+          BANK_WEEKS: ${{ github.event.inputs.bank_weeks }}
+        run: |
+          for w in $BROKER_WEEKS; do python brokers/ingest_brokers.py "data/historical/BrokerWeeklyIntel-$w.json"; done
+          for w in $BANK_WEEKS; do python banks/ingest_banks.py "banks/backfill/$w.json"; done

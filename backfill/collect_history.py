@@ -1,8 +1,9 @@
 """Backfill collector: dated Play Store (all entities) + App Store RSS (banks) reviews back to a cutoff.
 Low and slow: one request at a time, random 8-15s between pages, 30s between apps, exponential backoff on errors/429."""
+import socket; socket.setdefaulttimeout(60)
 import json, os, random, sys, time, datetime as dt, urllib.request
 from google_play_scraper import reviews, Sort
-CUT = dt.datetime(2026, 8, 31)  # Monday of ISO 2026-W36
+CUT = dt.datetime.fromisoformat(os.getenv("CUT", "2026-08-31"))  # default Monday of ISO 2026-W36
 MAXPAGES = int(os.getenv("MAXPAGES", "25"))
 OUT = sys.argv[1]
 ents = json.load(open(sys.argv[2]))
