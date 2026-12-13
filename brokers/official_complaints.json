@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-01",
+ "updated": "2026-12-13",
  "active_clients_source": {
   "month": "2026-09",
   "source": "NSE broker-wise active clients, September 2026 (as compiled from NSE disclosures)",
@@ -95,10 +95,24 @@
      "resolved": 127,
      "pending_end": 27,
      "avg_resolution_days": 6.07
+    },
+    "2026-10": {
+     "carried_forward": 27,
+     "received": 105,
+     "resolved": 107,
+     "pending_end": 25,
+     "avg_resolution_days": 5.0
+    },
+    "2026-11": {
+     "carried_forward": 25,
+     "received": 93,
+     "resolved": 94,
+     "pending_end": 24,
+     "avg_resolution_days": 5.45
     }
    },
    "data_url": "https://docs.google.com/spreadsheets/d/12_L4ku18tU12orNkyFJIY2Kkv03YNssT8GNK8tNdf_c/export?format=csv",
-   "fetched_on": "2026-11-01",
+   "fetched_on": "2026-12-13",
    "fetch_status": "ok",
    "note": ""
   },
@@ -142,12 +156,24 @@
      "received": 182,
      "resolved": 180,
      "pending_end": 34
+    },
+    "2026-10": {
+     "carried_forward": 34,
+     "received": 196,
+     "resolved": 184,
+     "pending_end": 46
+    },
+    "2026-11": {
+     "carried_forward": 46,
+     "received": 190,
+     "resolved": 197,
+     "pending_end": 39
     }
    },
    "data_url": "https://www.kotakneo.com/contact-us/investor-grievance-report-stock-brokers/",
-   "fetched_on": "2026-10-29",
-   "fetch_status": "stale",
-   "note": "refresh failed 2026-11-01: HTTP fail https://www.kotakneo.com/contact-us/investor-grievance-report-stock-brokers/"
+   "fetched_on": "2026-12-13",
+   "fetch_status": "ok",
+   "note": ""
   },
   "hdfc-sky": {
    "entity": "HDFC Securities Ltd (HDFC Sky)",
@@ -189,10 +215,22 @@
      "received": 58,
      "resolved": 92,
      "pending_end": 14
+    },
+    "2026-10": {
+     "carried_forward": 14,
+     "received": 74,
+     "resolved": 64,
+     "pending_end": 24
+    },
+    "2026-11": {
+     "carried_forward": 24,
+     "received": 61,
+     "resolved": 56,
+     "pending_end": 29
     }
    },
    "data_url": "https://hdfcsec.com/investor-complaints-data-stock-broking",
-   "fetched_on": "2026-11-01",
+   "fetched_on": "2026-12-13",
    "fetch_status": "ok",
    "note": ""
   },
@@ -272,10 +310,22 @@
      "received": 239,
      "resolved": 245,
      "pending_end": 25
+    },
+    "2026-10": {
+     "carried_forward": 25,
+     "received": 217,
+     "resolved": 229,
+     "pending_end": 13
+    },
+    "2026-11": {
+     "carried_forward": 13,
+     "received": 225,
+     "resolved": 221,
+     "pending_end": 17
     }
    },
    "data_url": "https://secure.icicidirect.com/customer/staticdata/Annexure-B_Complaint%20format_Stock%20broker.pdf",
-   "fetched_on": "2026-11-01",
+   "fetched_on": "2026-12-13",
    "fetch_status": "ok",
    "note": ""
   },
@@ -319,10 +369,22 @@
      "received": 168,
      "resolved": 149,
      "pending_end": 46
+    },
+    "2026-10": {
+     "carried_forward": 46,
+     "received": 295,
+     "resolved": 303,
+     "pending_end": 38
+    },
+    "2026-11": {
+     "carried_forward": 38,
+     "received": 199,
+     "resolved": 203,
+     "pending_end": 34
     }
    },
-   "data_url": "https://assets.upstox.com/content/assets/pdfs/cms/investor-details/investor-charterwebsitedatasecuritiesseptember26.pdf",
-   "fetched_on": "2026-11-01",
+   "data_url": "https://assets.upstox.com/content/assets/pdfs/cms/investor-details/investor-charterwebsitedatasecuritiesnovember26.pdf",
+   "fetched_on": "2026-12-13",
    "fetch_status": "ok",
    "note": ""
   },
@@ -370,8 +432,8 @@
    },
    "data_url": "https://www.sahi.com/assets/uploads/Sep_2026_666bd50e25.pdf",
    "fetched_on": "2026-11-01",
-   "fetch_status": "ok",
-   "note": ""
+   "fetch_status": "stale",
+   "note": "refresh failed 2026-12-13: no data link on page"
   },
   "dhan": {
    "entity": "Raise Securities Pvt Ltd",
@@ -413,10 +475,22 @@
      "received": 44,
      "resolved": 40,
      "pending_end": 15
+    },
+    "2026-10": {
+     "carried_forward": 15,
+     "received": 27,
+     "resolved": 35,
+     "pending_end": 7
+    },
+    "2026-11": {
+     "carried_forward": 7,
+     "received": 35,
+     "resolved": 11,
+     "pending_end": 31
     }
    },
    "data_url": "https://dhan.co/download-centre-pdf/Grievances.pdf",
-   "fetched_on": "2026-11-01",
+   "fetched_on": "2026-12-13",
    "fetch_status": "ok",
    "note": ""
   },
@@ -496,10 +570,22 @@
      "received": 105,
      "resolved": 118,
      "pending_end": 30
+    },
+    "2026-10": {
+     "carried_forward": 30,
+     "received": 96,
+     "resolved": 101,
+     "pending_end": 25
+    },
+    "2026-11": {
+     "carried_forward": 25,
+     "received": 70,
+     "resolved": 59,
+     "pending_end": 36
     }
    },
    "data_url": "https://www.sharekhan.com/MediaGalary/Newsletter/Stock-Broker-Complaint-Data-271124.pdf",
-   "fetched_on": "2026-11-01",
+   "fetched_on": "2026-12-13",
    "fetch_status": "ok",
    "note": ""
   },
@@ -541,8 +627,8 @@
    },
    "data_url": "https://storage.googleapis.com/5paisa-prod-storage/files/investor_charter/2026-09/stock-broker-aug.pdf",
    "fetched_on": "2026-11-01",
-   "fetch_status": "ok",
-   "note": ""
+   "fetch_status": "stale",
+   "note": "refresh failed 2026-12-13: no monthly file found"
   },
   "groww": {
    "entity": "Groww Invest Tech Pvt Ltd",
