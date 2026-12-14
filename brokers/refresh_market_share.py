@@ -46,11 +46,59 @@ def parse(path):
             if k in H: d[k]=num(r[H[k]])
         rows.append(d)
     return dict(month=f"{y}-{mo:02d}",updated=str(upd),fy=fy.group(0)[7:],rows=rows,cols=sorted(H))
-N=[('zerodha','Zerodha'),('groww|nextbillion','Groww'),('rksv|upstox','Upstox'),('angel','Angel One'),('icici sec','ICICI Direct'),('hdfc sec','HDFC Securities'),('kotak sec','Kotak Securities'),('sharekhan','Sharekhan'),('5paisa','5Paisa'),('motilal','Motilal Oswal'),('axis sec','Axis Direct'),('sbicap','SBI Securities'),('iifl|india infoline','IIFL Securities'),('paytm','Paytm Money'),('raise sec','Dhan'),('fyers','Fyers'),('karvy','Karvy'),('geojit','Geojit'),('indstocks|indmoney','INDmoney'),('aaritya','Sahi'),('choice equity','Choice'),('edelweiss|nuvama','Nuvama (Edelweiss)'),('alice blue','Alice Blue'),('samco','Samco'),('religare','Religare'),('smc global','SMC Global'),('m stock|mirae','m.Stock (Mirae)')]
+N=[('zerodha','Zerodha'),('groww|nextbillion','Groww'),('rksv|upstox','Upstox'),('angel','Angel One'),('icici sec','ICICI Direct'),('hdfc sec','HDFC Securities'),('kotak sec','Kotak Securities'),('sharekhan','Sharekhan'),('5paisa','5Paisa'),('motilal','Motilal Oswal'),('axis sec','Axis Direct'),('sbicap','SBI Securities'),('iifl|india infoline','IIFL Securities'),('paytm','Paytm Money'),('raise sec|moneylicious','Dhan'),('fyers','Fyers'),('karvy','Karvy'),('geojit','Geojit'),('indstocks|indmoney','INDmoney'),('aaritya','Sahi'),('choice equity','Choice'),('edelweiss|nuvama','Nuvama (Edelweiss)'),('alice blue','Alice Blue'),('samco','Samco'),('religare','Religare'),('smc global','SMC Global'),('m stock|mirae','m.Stock (Mirae)')]
+# Separate legal entities whose names contain a brand keyword but are NOT that broker.
+# They keep their own name (never the brand), so they cannot take over the brand's series.
+OWN=[('rksv commodit','RKSV Commodities'),('angel securities','Angel Securities'),('primary dealership','ICICI Securities Primary Dealership'),
+     ('zerodha securities','Zerodha Securities'),('sharekhan comtrade','Sharekhan Comtrade'),('edelweiss securities','Edelweiss Securities'),
+     ('nuvama wealth management','Nuvama Wealth Management'),('iifl wealth','IIFL Wealth Management'),('religare capital','Religare Capital Markets'),
+     ('mnm stock','MNM Stock Broking')]
+def plain(n):
+    return re.sub(r'\s+(Limited|Ltd\.?|Pvt\.?|Private)\b.*$','',re.sub(r'\s+',' ',n.strip()),flags=re.I).title()
 def norm(n):
+    low=re.sub(r'\s+',' ',n.strip().lower())
+    for k,v in OWN:
+        if k in low: return v
     for k,v in N:
-        if re.search(k,n.lower()): return v
-    return re.sub(r'\s+(Limited|Ltd\.?|Pvt\.?|Private)\b.*$','',n.strip(),flags=re.I).title()
+        if re.search(k,low): return v
+    return plain(n)
+def entity_key(n):
+    """Same legal entity written differently (case, spacing, trailing brand tag like '(Dhan App)')."""
+    s=re.sub(r'\s+',' ',n.strip().lower())
+    return re.sub(r'\s*\((dhan app|dhan|upstox|groww|edelweiss)\)\s*$','',s).strip()
+SUMF=['complaints','resolved','pending','arb_filed']
+BRANDS={v for _,v in N}|{v for _,v in OWN}
+def build_rows(items,keep_existing=False):
+    """items: broker rows (need legal_name, active_clients). Returns rows with unique canonical names.
+    1) rows of the same legal entity (duplicate NSE lines) are merged; complaint counts are summed.
+    2) if two different entities still share a name, the one with more active clients keeps it."""
+    ents={}
+    for x in items:
+        if not x.get('active_clients'): continue
+        k=entity_key(x['legal_name'])
+        if k not in ents: ents[k]=dict(x); continue
+        e=ents[k]
+        for f in SUMF:
+            if x.get(f) is not None: e[f]=(e.get(f) or 0)+x[f]
+        if e.get('total_ucc') is None and x.get('total_ucc') is not None: e['total_ucc']=x['total_ucc']
+        e['active_clients']=max(e['active_clients'],x['active_clients'])
+        if x.get('broker') in BRANDS and e.get('broker') not in BRANDS: e['broker']=x['broker']; e['legal_name']=x['legal_name']
+    rows=sorted(ents.values(),key=lambda x:-x['active_clients'])
+    taken=set()
+    for x in rows:
+        b=norm(x['legal_name'])
+        # rebuild of stored history: rows governed by a brand rule / OWN list get the rule's name;
+        # rows whose stored name is a brand they are not (e.g. Dhani Stocks stored as "Dhan") are reset;
+        # every other row keeps its existing display name.
+        if keep_existing and x.get('broker') and b==plain(x['legal_name']) and x['broker'] not in {v for _,v in N}:
+            b=x['broker']
+        if b in taken:  # different legal entity with the same display name: use its full legal name
+            ln=re.sub(r'\s+',' ',x['legal_name'].strip())
+            b=ln.title()
+            if b in taken: b=f"{ln.title()} ({x['active_clients']:,} clients)"
+        taken.add(b); x['broker']=b
+    for i,x in enumerate(rows): x['rank']=i+1
+    return rows
 
 def fy_code(d):
     y=d.year if d.month>=4 else d.year-1
@@ -71,18 +119,18 @@ def fetch():
         b=urllib.request.urlopen(urllib.request.Request('https://web.archive.org/web/2id_/'+url,headers={'User-Agent':UA}),timeout=120).read();src='https://web.archive.org/web/'+url
     p=os.path.join('/tmp',f'isc_report1C_{code}.xls');open(p,'wb').write(b);return p,src,prev.strftime('%Y-%m')
 data=json.load(open(F));have={m['month'] for m in data['months']}
+if os.environ.get('REBUILD'):
+    # Offline rebuild: re-apply the name rules to every stored month (no network). CSV is left untouched.
+    data=json.load(open(F))
+    for m in data['months']:
+        m['brokers']=build_rows(m['brokers'],keep_existing=True); m['broker_count']=len(m['brokers'])
+    json.dump(data,open(F,'w'),indent=0,separators=(',',':'))
+    print('rebuilt',len(data['months']),'months'); sys.exit(0)
 today=datetime.date.today();want=(today.replace(day=1)-datetime.timedelta(days=1)).strftime('%Y-%m')
 if want in have and not os.environ.get('FORCE'): print('month',want,'already present; no-op');sys.exit(0)
 p,src,_=fetch();r=parse(p)
 if r['month'] in have and not os.environ.get('FORCE'): print('file still shows',r['month'],'(not yet updated by NSE); no-op');sys.exit(0)
-agg={}
-for x in r['rows']:
-    if not x['active_clients']: continue
-    b=norm(x['legal_name'])
-    if b in agg: b=x['legal_name'].title()
-    agg[b]=dict(broker=b,legal_name=x['legal_name'],active_clients=x['active_clients'],**{k:x[k] for k in ['total_ucc','complaints','resolved','pending','arb_filed'] if x.get(k) is not None})
-rows=sorted(agg.values(),key=lambda x:-x['active_clients'])
-for i,x in enumerate(rows): x['rank']=i+1
+rows=build_rows(r['rows'])
 data['months']=[m for m in data['months'] if m['month']!=r['month']]+[dict(month=r['month'],source='NSE Report 1C (isc_report1C)',source_url=src,nse_updated=r['updated'],fy=r['fy'],broker_count=len(rows),brokers=rows)]
 data['months'].sort(key=lambda m:m['month']);data['last_month']=data['months'][-1]['month']
 json.dump(data,open(F,'w'),indent=0,separators=(',',':'))
