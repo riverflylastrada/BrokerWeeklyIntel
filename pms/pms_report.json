@@ -1,7 +1,7 @@
 {
  "category": "pms",
- "week": "2026-W50",
- "generated_at": "2026-12-13T20:39:50.380094+00:00",
+ "week": "2026-W51",
+ "generated_at": "2026-12-14T20:31:39.613617+00:00",
  "pms": [
   {
    "slug": "stallion",
@@ -863,10 +863,17 @@
     }
    ],
    "counts": {
-    "social": 0
+    "social": 1
    },
    "confidence": "High",
-   "quotes": [],
+   "quotes": [
+    {
+     "text": "RuntimeError",
+     "source": "youtube",
+     "url": null,
+     "sentiment": "neutral"
+    }
+   ],
    "news": [],
    "rank": 13
   },
@@ -1442,17 +1449,10 @@
     }
    ],
    "counts": {
-    "social": 1
+    "social": 0
    },
    "confidence": "High",
-   "quotes": [
-    {
-     "text": "❤❤",
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=DpKJOU7im00&lc=UgxYKBzcMxUYezRqvbN4AaABAg",
-     "sentiment": "neutral"
-    }
-   ],
+   "quotes": [],
    "news": [],
    "rank": 20
   },
@@ -1533,17 +1533,10 @@
     }
    ],
    "counts": {
-    "social": 1
+    "social": 0
    },
    "confidence": "High",
-   "quotes": [
-    {
-     "text": "ConnectError",
-     "source": "reddit",
-     "url": null,
-     "sentiment": "neutral"
-    }
-   ],
+   "quotes": [],
    "news": [],
    "rank": 21
   },
