@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "active_clients_source": {
   "month": "2026-09",
   "source": "NSE broker-wise active clients, September 2026 (as compiled from NSE disclosures)",
@@ -112,7 +112,7 @@
     }
    },
    "data_url": "https://docs.google.com/spreadsheets/d/12_L4ku18tU12orNkyFJIY2Kkv03YNssT8GNK8tNdf_c/export?format=csv",
-   "fetched_on": "2026-12-13",
+   "fetched_on": "2026-12-20",
    "fetch_status": "ok",
    "note": ""
   },
@@ -171,7 +171,7 @@
     }
    },
    "data_url": "https://www.kotakneo.com/contact-us/investor-grievance-report-stock-brokers/",
-   "fetched_on": "2026-12-13",
+   "fetched_on": "2026-12-20",
    "fetch_status": "ok",
    "note": ""
   },
@@ -230,7 +230,7 @@
     }
    },
    "data_url": "https://hdfcsec.com/investor-complaints-data-stock-broking",
-   "fetched_on": "2026-12-13",
+   "fetched_on": "2026-12-20",
    "fetch_status": "ok",
    "note": ""
   },
@@ -325,7 +325,7 @@
     }
    },
    "data_url": "https://secure.icicidirect.com/customer/staticdata/Annexure-B_Complaint%20format_Stock%20broker.pdf",
-   "fetched_on": "2026-12-13",
+   "fetched_on": "2026-12-20",
    "fetch_status": "ok",
    "note": ""
   },
@@ -384,7 +384,7 @@
     }
    },
    "data_url": "https://assets.upstox.com/content/assets/pdfs/cms/investor-details/investor-charterwebsitedatasecuritiesnovember26.pdf",
-   "fetched_on": "2026-12-13",
+   "fetched_on": "2026-12-20",
    "fetch_status": "ok",
    "note": ""
   },
@@ -433,7 +433,7 @@
    "data_url": "https://www.sahi.com/assets/uploads/Sep_2026_666bd50e25.pdf",
    "fetched_on": "2026-11-01",
    "fetch_status": "stale",
-   "note": "refresh failed 2026-12-13: no data link on page"
+   "note": "refresh failed 2026-12-20: no data link on page"
   },
   "dhan": {
    "entity": "Raise Securities Pvt Ltd",
@@ -490,7 +490,7 @@
     }
    },
    "data_url": "https://dhan.co/download-centre-pdf/Grievances.pdf",
-   "fetched_on": "2026-12-13",
+   "fetched_on": "2026-12-20",
    "fetch_status": "ok",
    "note": ""
   },
@@ -585,7 +585,7 @@
     }
    },
    "data_url": "https://www.sharekhan.com/MediaGalary/Newsletter/Stock-Broker-Complaint-Data-271124.pdf",
-   "fetched_on": "2026-12-13",
+   "fetched_on": "2026-12-20",
    "fetch_status": "ok",
    "note": ""
   },
@@ -628,7 +628,7 @@
    "data_url": "https://storage.googleapis.com/5paisa-prod-storage/files/investor_charter/2026-09/stock-broker-aug.pdf",
    "fetched_on": "2026-11-01",
    "fetch_status": "stale",
-   "note": "refresh failed 2026-12-13: no monthly file found"
+   "note": "refresh failed 2026-12-20: no monthly file found"
   },
   "groww": {
    "entity": "Groww Invest Tech Pvt Ltd",
