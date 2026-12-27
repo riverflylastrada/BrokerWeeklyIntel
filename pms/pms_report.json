@@ -1,7 +1,7 @@
 {
  "category": "pms",
- "week": "2026-W51",
- "generated_at": "2026-12-20T11:46:17.638795+00:00",
+ "week": "2026-W52",
+ "generated_at": "2026-12-27T12:34:40.898673+00:00",
  "pms": [
   {
    "slug": "stallion",
@@ -176,10 +176,17 @@
     }
    ],
    "counts": {
-    "social": 0
+    "social": 1
    },
    "confidence": "High",
-   "quotes": [],
+   "quotes": [
+    {
+     "text": "ConnectError",
+     "source": "reddit",
+     "url": null,
+     "sentiment": "neutral"
+    }
+   ],
    "news": [],
    "rank": 3
   },
@@ -392,35 +399,10 @@
     }
    ],
    "counts": {
-    "social": 5
+    "social": 0
    },
    "confidence": "High",
-   "quotes": [
-    {
-     "text": "I meet him 10 years back, when he had hair.",
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=F9cnJLGx67k&lc=UgxGFPMkvagkNcxDbeF4AaABAg",
-     "sentiment": "neutral"
-    },
-    {
-     "text": "Pe 40 ka hai to table par kya left hai bhai 😂😂",
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=F9cnJLGx67k&lc=UgydNEu7WN5gS7ir6Zl4AaABAg",
-     "sentiment": "neutral"
-    },
-    {
-     "text": "All jargon no valuable logic. He is not saying how he arrived at the valuation. Presentation to the birad is not the way to set valuation from investors perspective.  But i am surprised about the timing of ipo.",
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=F9cnJLGx67k&lc=Ugxqo2bxyFKehz_mZXF4AaABAg",
-     "sentiment": "neutral"
-    },
-    {
-     "text": "Point blank question",
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=F9cnJLGx67k&lc=UgxL0d6T3pYOO5v1XIZ4AaABAg",
-     "sentiment": "neutral"
-    }
-   ],
+   "quotes": [],
    "news": [],
    "rank": 6
   },
@@ -505,7 +487,7 @@
    "sebi_reg": "INP000004995",
    "legal_name": "SAMEEKSHA CAPITAL PRIVATE LIMITED",
    "as_of_month": "2026-11",
-   "overall": 8.1,
+   "overall": 8.0,
    "params": {
     "returns_vs_benchmark": 5.3,
     "consistency": 10.0,
@@ -513,7 +495,7 @@
     "regulatory_record": 10,
     "aum_client_growth": 6.0,
     "disclosure_transparency": 10.0,
-    "sentiment": 6.4
+    "sentiment": 6.0
    },
    "aum_cr": 1417.3,
    "clients": 648,
@@ -558,35 +540,10 @@
     }
    ],
    "counts": {
-    "social": 10
+    "social": 0
    },
    "confidence": "High",
-   "quotes": [
-    {
-     "text": "Sirr hle glasscoat ke bare mein bataye",
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=lydAizKcvHc&lc=Ugwql2SxCsUMOtVhgXB4AaABAg",
-     "sentiment": "neutral"
-    },
-    {
-     "text": "The best and most needed advice on PMS. Sometimes marketing tells only glamours about these products, but harsh reality comes after investing. This quick reel can save many people to go into the trap.",
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=vOzxqkLjvIo&lc=UgwQVwywAFHfdXjC5HZ4AaABAg",
-     "sentiment": "positive"
-    },
-    {
-     "text": "Sir PMS ko tho 10 year lage thea, but what about mutual fund",
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=vOzxqkLjvIo&lc=UgylaTosF8JRhQrmV254AaABAg",
-     "sentiment": "neutral"
-    },
-    {
-     "text": "We want to discuss our investment with Kapil Jain directly can we do so ??",
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=vOzxqkLjvIo&lc=UgzuIqkHxUqi8n0PHWp4AaABAg",
-     "sentiment": "neutral"
-    }
-   ],
+   "quotes": [],
    "news": [],
    "rank": 8
   },
